@@ -18,46 +18,9 @@
     }
   ],
   "contributions": {
-    "total": 277,
+    "total": 269,
     "href": "https://github.com/heyq02",
     "weeks": [
-      [
-        {
-          "date": "2025-11-23",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-11-24",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-11-25",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-11-26",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-11-27",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-11-28",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-11-29",
-          "count": 0,
-          "level": 0
-        }
-      ],
       [
         {
           "date": "2025-11-30",
@@ -1741,8 +1704,8 @@
         },
         {
           "date": "2026-10-14",
-          "count": 18,
-          "level": 3
+          "count": 0,
+          "level": 0
         },
         {
           "date": "2026-10-15",
@@ -1978,6 +1941,13 @@
         },
         {
           "date": "2026-11-28",
+          "count": 10,
+          "level": 2
+        }
+      ],
+      [
+        {
+          "date": "2026-11-29",
           "count": 0,
           "level": 0
         }
