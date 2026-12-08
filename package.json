@@ -19,6 +19,7 @@
     "@liangmi/vp-config": "catalog:",
     "@types/node": "catalog:",
     "bumpp": "^12.3.0",
+    "rstack": "0.10.1",
     "typescript": "catalog:",
     "vite": "catalog:",
     "vite-plus": "catalog:"

@@ -1,161 +1,3 @@
----
-lockfileVersion: '9.0'
-
-importers:
-
-  .:
-    configDependencies: {}
-    packageManagerDependencies:
-      pnpm:
-        specifier: 12.10.1
-        version: 12.10.1
-
-packages:
-
-  '@pnpm/exe.android-arm64@12.10.1':
-    resolution: {integrity: sha512-CVTlHPwNvadQCJD9bGSMzWIhFX8QpjtqC2c27dhdnn/9iKzEjZ3qL62o3gHpKbIuo6qn4WxTKRoaokgNdReBig==}
-    cpu: [arm64]
-    os: [android]
-
-  '@pnpm/exe.android-x64@12.10.1':
-    resolution: {integrity: sha512-NFiYLIaodY7da0XIebwcU3JoP7IK/lzF7zgKSSP+9H+QcFnQ1GDfBkuBKCYJzZ+Xu0WH54neIPLBBCaOjaaauA==}
-    cpu: [x64]
-    os: [android]
-
-  '@pnpm/exe.darwin-arm64@12.10.1':
-    resolution: {integrity: sha512-0O8tdQ8ijlPJudXspLMTcitMkdBEz6uUflazL5uQE0WMs85oQIp0U+5hfEktMFB64QqEhjqlvvujTwbzdr9oMg==}
-    cpu: [arm64]
-    os: [darwin]
-
-  '@pnpm/exe.darwin-x64@12.10.1':
-    resolution: {integrity: sha512-ud+1/uZOKEo8P/AsPynOJc/LNwfI0j6WwCElibj71rU9l4nIBnsSn+wWTIPZPkZ4BBSH5+82azSnAARMyJ1lNA==}
-    cpu: [x64]
-    os: [darwin]
-
-  '@pnpm/exe.freebsd-x64@12.10.1':
-    resolution: {integrity: sha512-mj9PE5rf8uAfQQ2K66HSATMSut+lNiB4eSqFd5+azFVCMnxNSy/32xpZQJT21PhnN3Y4qbK+iKHe5nWAxSuRhw==}
-    cpu: [x64]
-    os: [freebsd]
-
-  '@pnpm/exe.linux-arm64-musl@12.10.1':
-    resolution: {integrity: sha512-xba+00wZJ8Um6rBJJjWl88uJj0tydB8dtomvjlCLvi0uL32vpa9CRP8Vv26FIXvbiZ1bo2RCzYt/eChxJVV52w==}
-    cpu: [arm64]
-    os: [linux]
-    libc: [musl]
-
-  '@pnpm/exe.linux-arm64@12.10.1':
-    resolution: {integrity: sha512-oBdMp69ScC9UnniG4qZAQVr2fBDSXjm4yk/72vkEVyrlwS23yMxcRQl7Qdo3sgXPAygY6TWnPRKm4rXzjoyW7w==}
-    cpu: [arm64]
-    os: [linux]
-    libc: [glibc]
-
-  '@pnpm/exe.linux-ppc64@12.10.1':
-    resolution: {integrity: sha512-Yyb3wu09h3c7mLme270uHFiVaAIUHC411Ru9LIU2BKUIstrGlXa9OqqVWoXaRgYRdFdOFknkwG7GNn6ygwLbnw==}
-    cpu: [ppc64]
-    os: [linux]
-    libc: [glibc]
-
-  '@pnpm/exe.linux-riscv64@12.10.1':
-    resolution: {integrity: sha512-PdkeUFFkybknnGkWP0H22eMpIiS4OZXL5BcQzF4lh+vmrW3IaC2HOkbANKgot/PKO0Kl77pzA/6PKFxgbgfXIQ==}
-    cpu: [riscv64]
-    os: [linux]
-    libc: [glibc]
-
-  '@pnpm/exe.linux-s390x@12.10.1':
-    resolution: {integrity: sha512-1okKuHKJwJPAbofDxfhZWAUxEWtee4ZSf7Pah8kcvocaJkf2WxFJ5KVTiNIvDml5GLidDQsgf7Pcf/WHbCak7Q==}
-    cpu: [s390x]
-    os: [linux]
-    libc: [glibc]
-
-  '@pnpm/exe.linux-x64-musl@12.10.1':
-    resolution: {integrity: sha512-e6IqzVNkPa7srFKJKnY23uWJ+qz0LaRWiTUo/sHfFXRRMRzB5uNOr6qWWip/jqhdGwU91n9J7LrEYZ6e0tRczw==}
-    cpu: [x64]
-    os: [linux]
-    libc: [musl]
-
-  '@pnpm/exe.linux-x64@12.10.1':
-    resolution: {integrity: sha512-ZByV0DRgWzGaDSjT5ddRBASdwz+r/qPMYh7o6RGmPQjtRGNFbSl94xY2DcAM8mqCOZJUUDtAXQ+wpBXcdpKlkg==}
-    cpu: [x64]
-    os: [linux]
-    libc: [glibc]
-
-  '@pnpm/exe.win32-arm64@12.10.1':
-    resolution: {integrity: sha512-I7QZHcjioG7orFeCRUFUHByJ1G0zFPnAlaGGyrUvb6MGkv5oeNwNPl7t+Gp+7zHfnMcgLGJ1a+Wfim0IDw3lOw==}
-    cpu: [arm64]
-    os: [win32]
-
-  '@pnpm/exe.win32-x64@12.10.1':
-    resolution: {integrity: sha512-4WJFdp58EKlCj0zLobrXU0vpszSZIr4X/3y/uNbAQqGW0zE+VdruZB0gFc3L2kzsUzVwTYbaCn+XEhnCYSAlTg==}
-    cpu: [x64]
-    os: [win32]
-
-  pnpm@12.10.1:
-    resolution: {integrity: sha512-ukCjfrGjcNYP6oxM8dNkwTvMzvUY6YrSvO6VT1OdONo3RY5YJho/pV4GUjRQ6g//+fSXsTW+QfLBXBZCusrObA==}
-    engines: {node: '>=18.*'}
-    hasBin: true
-
-snapshots:
-
-  '@pnpm/exe.android-arm64@12.10.1':
-    optional: true
-
-  '@pnpm/exe.android-x64@12.10.1':
-    optional: true
-
-  '@pnpm/exe.darwin-arm64@12.10.1':
-    optional: true
-
-  '@pnpm/exe.darwin-x64@12.10.1':
-    optional: true
-
-  '@pnpm/exe.freebsd-x64@12.10.1':
-    optional: true
-
-  '@pnpm/exe.linux-arm64-musl@12.10.1':
-    optional: true
-
-  '@pnpm/exe.linux-arm64@12.10.1':
-    optional: true
-
-  '@pnpm/exe.linux-ppc64@12.10.1':
-    optional: true
-
-  '@pnpm/exe.linux-riscv64@12.10.1':
-    optional: true
-
-  '@pnpm/exe.linux-s390x@12.10.1':
-    optional: true
-
-  '@pnpm/exe.linux-x64-musl@12.10.1':
-    optional: true
-
-  '@pnpm/exe.linux-x64@12.10.1':
-    optional: true
-
-  '@pnpm/exe.win32-arm64@12.10.1':
-    optional: true
-
-  '@pnpm/exe.win32-x64@12.10.1':
-    optional: true
-
-  pnpm@12.10.1:
-    optionalDependencies:
-      '@pnpm/exe.android-arm64': 12.10.1
-      '@pnpm/exe.android-x64': 12.10.1
-      '@pnpm/exe.darwin-arm64': 12.10.1
-      '@pnpm/exe.darwin-x64': 12.10.1
-      '@pnpm/exe.freebsd-x64': 12.10.1
-      '@pnpm/exe.linux-arm64': 12.10.1
-      '@pnpm/exe.linux-arm64-musl': 12.10.1
-      '@pnpm/exe.linux-ppc64': 12.10.1
-      '@pnpm/exe.linux-riscv64': 12.10.1
-      '@pnpm/exe.linux-s390x': 12.10.1
-      '@pnpm/exe.linux-x64': 12.10.1
-      '@pnpm/exe.linux-x64-musl': 12.10.1
-      '@pnpm/exe.win32-arm64': 12.10.1
-      '@pnpm/exe.win32-x64': 12.10.1
-
----
 lockfileVersion: '9.0'
 
 settings:
@@ -195,13 +37,16 @@ importers:
         version: 21.2.4
       '@liangmi/vp-config':
         specifier: 'catalog:'
-        version: 1.0.1(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
+        version: 1.0.1(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
       '@types/node':
         specifier: 'catalog:'
         version: 26.6.6
       bumpp:
         specifier: ^12.3.0
         version: 12.3.0
+      rstack:
+        specifier: 0.10.1
+        version: 0.10.1(@rspress/core@2.1.1(@rspack/core@2.3.6(@swc/helpers@0.5.24))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3))(core-js@3.42.0)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(typescript@7.0.2)
       typescript:
         specifier: 'catalog:'
         version: 7.0.2
@@ -210,13 +55,13 @@ importers:
         version: '@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.6)(jiti@2.7.0)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)'
       vite-plus:
         specifier: 'catalog:'
-        version: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
+        version: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
 
   apps/cli:
     devDependencies:
       '@liangmi/vp-config':
         specifier: 'catalog:'
-        version: 1.0.1(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
+        version: 1.0.1(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
       '@types/node':
         specifier: 'catalog:'
         version: 26.6.6
@@ -225,7 +70,7 @@ importers:
         version: 7.0.2
       vite-plus:
         specifier: 'catalog:'
-        version: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
+        version: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
 
   apps/site:
     dependencies:
@@ -267,7 +112,7 @@ importers:
         version: link:../../packages/rspress-theme-ui
       '@rspress/core':
         specifier: ^2.1.1
-        version: 2.1.1(@rspack/core@2.3.0(@swc/helpers@0.5.23))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1)
+        version: 2.1.1(@rspack/core@2.3.6(@swc/helpers@0.5.24))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3)
       react:
         specifier: ^19.3.0
         version: 19.3.1
@@ -276,17 +121,17 @@ importers:
         version: 19.3.1(react@19.3.1)
       rspress-plugin-reading-time:
         specifier: ^1.0.2
-        version: 1.0.2(@rspress/core@2.1.1(@rspack/core@2.3.0(@swc/helpers@0.5.23))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1))(supports-color@8.1.1)
+        version: 1.0.2(@rspress/core@2.1.1(@rspack/core@2.3.6(@swc/helpers@0.5.24))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3))
     devDependencies:
       '@liangmi/vp-config':
         specifier: 'catalog:'
-        version: 1.0.1(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
+        version: 1.0.1(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
       '@rsbuild/plugin-tailwindcss':
         specifier: ^2.0.3
-        version: 2.0.3(@rsbuild/core@2.3.0(core-js@3.42.0))(@rspack/core@2.3.0(@swc/helpers@0.5.23))(webpack@5.112.2(lightningcss@1.33.0)(postcss@8.5.31)(uglify-js@3.19.3))
+        version: 2.0.3(@rsbuild/core@2.3.8(core-js@3.42.0))(@rspack/core@2.3.6(@swc/helpers@0.5.24))(webpack@5.112.2)
       '@rspress/plugin-rss':
         specifier: ^2.1.0-beta.2
-        version: 2.1.0-beta.2(@rspress/core@2.1.1(@rspack/core@2.3.0(@swc/helpers@0.5.23))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1))
+        version: 2.1.0-beta.2(@rspress/core@2.1.1(@rspack/core@2.3.6(@swc/helpers@0.5.24))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3))
       '@types/node':
         specifier: 'catalog:'
         version: 26.6.6
@@ -304,16 +149,16 @@ importers:
         version: 7.0.2
       vite-plus:
         specifier: 'catalog:'
-        version: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
+        version: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
 
   packages/rspress-plugin-annotation-words:
     devDependencies:
       '@liangmi/vp-config':
         specifier: 'catalog:'
-        version: 1.0.1(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
+        version: 1.0.1(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
       '@rspress/core':
         specifier: ^2.1.1
-        version: 2.1.1(@rspack/core@2.3.0(@swc/helpers@0.5.23))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1)
+        version: 2.1.1(@rspack/core@2.3.6(@swc/helpers@0.5.23))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3)
       '@types/node':
         specifier: 'catalog:'
         version: 26.6.6
@@ -334,7 +179,7 @@ importers:
         version: 7.0.2
       vite-plus:
         specifier: 'catalog:'
-        version: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
+        version: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
 
   packages/rspress-plugin-blog-meta:
     dependencies:
@@ -344,10 +189,10 @@ importers:
     devDependencies:
       '@liangmi/vp-config':
         specifier: 'catalog:'
-        version: 1.0.1(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
+        version: 1.0.1(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
       '@rspress/core':
         specifier: ^2.1.1
-        version: 2.1.1(@rspack/core@2.3.0(@swc/helpers@0.5.23))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1)
+        version: 2.1.1(@rspack/core@2.3.6(@swc/helpers@0.5.24))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3)
       '@types/node':
         specifier: 'catalog:'
         version: 26.6.6
@@ -356,16 +201,16 @@ importers:
         version: 7.0.2
       vite-plus:
         specifier: 'catalog:'
-        version: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
+        version: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
 
   packages/rspress-plugin-gh-pages-workflow:
     devDependencies:
       '@liangmi/vp-config':
         specifier: 'catalog:'
-        version: 1.0.1(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
+        version: 1.0.1(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
       '@rspress/core':
         specifier: ^2.1.1
-        version: 2.1.1(@rspack/core@2.3.0(@swc/helpers@0.5.23))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1)
+        version: 2.1.1(@rspack/core@2.3.6(@swc/helpers@0.5.24))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3)
       '@types/node':
         specifier: 'catalog:'
         version: 26.6.6
@@ -374,7 +219,7 @@ importers:
         version: 7.0.2
       vite-plus:
         specifier: 'catalog:'
-        version: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
+        version: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
 
   packages/rspress-plugin-profile:
     dependencies:
@@ -390,10 +235,10 @@ importers:
     devDependencies:
       '@liangmi/vp-config':
         specifier: 'catalog:'
-        version: 1.0.1(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
+        version: 1.0.1(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
       '@rspress/core':
         specifier: ^2.1.1
-        version: 2.1.1(@rspack/core@2.3.0(@swc/helpers@0.5.23))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1)
+        version: 2.1.1(@rspack/core@2.3.6(@swc/helpers@0.5.24))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3)
       '@types/node':
         specifier: 'catalog:'
         version: 26.6.6
@@ -402,7 +247,7 @@ importers:
         version: 7.0.2
       vite-plus:
         specifier: 'catalog:'
-        version: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
+        version: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
 
   packages/rspress-plugin-site-assets:
     dependencies:
@@ -412,10 +257,10 @@ importers:
     devDependencies:
       '@liangmi/vp-config':
         specifier: 'catalog:'
-        version: 1.0.1(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
+        version: 1.0.1(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
       '@rspress/core':
         specifier: ^2.1.1
-        version: 2.1.1(@rspack/core@2.3.0(@swc/helpers@0.5.23))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1)
+        version: 2.1.1(@rspack/core@2.3.6(@swc/helpers@0.5.24))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3)
       '@types/node':
         specifier: 'catalog:'
         version: 26.6.6
@@ -424,16 +269,16 @@ importers:
         version: 7.0.2
       vite-plus:
         specifier: 'catalog:'
-        version: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
+        version: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
 
   packages/rspress-plugin-site-dist:
     devDependencies:
       '@liangmi/vp-config':
         specifier: 'catalog:'
-        version: 1.0.1(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
+        version: 1.0.1(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
       '@rspress/core':
         specifier: ^2.1.1
-        version: 2.1.1(@rspack/core@2.3.0(@swc/helpers@0.5.23))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1)
+        version: 2.1.1(@rspack/core@2.3.6(@swc/helpers@0.5.24))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3)
       '@types/node':
         specifier: 'catalog:'
         version: 26.6.6
@@ -442,13 +287,13 @@ importers:
         version: 7.0.2
       vite-plus:
         specifier: 'catalog:'
-        version: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
+        version: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
 
   packages/rspress-plugin-utils:
     devDependencies:
       '@liangmi/vp-config':
         specifier: 'catalog:'
-        version: 1.0.1(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
+        version: 1.0.1(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
       '@types/node':
         specifier: 'catalog:'
         version: 26.6.6
@@ -457,16 +302,16 @@ importers:
         version: 7.0.2
       vite-plus:
         specifier: 'catalog:'
-        version: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
+        version: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
 
   packages/rspress-plugin-watermark:
     devDependencies:
       '@liangmi/vp-config':
         specifier: 'catalog:'
-        version: 1.0.1(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
+        version: 1.0.1(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
       '@rspress/core':
         specifier: ^2.1.1
-        version: 2.1.1(@rspack/core@2.3.0(@swc/helpers@0.5.23))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1)
+        version: 2.1.1(@rspack/core@2.3.6(@swc/helpers@0.5.24))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3)
       '@types/node':
         specifier: 'catalog:'
         version: 26.6.6
@@ -487,19 +332,19 @@ importers:
         version: 7.0.2
       vite-plus:
         specifier: 'catalog:'
-        version: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
+        version: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
 
   packages/rspress-site-content:
     devDependencies:
       '@liangmi/vp-config':
         specifier: 'catalog:'
-        version: 1.0.1(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
+        version: 1.0.1(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
       typescript:
         specifier: 'catalog:'
         version: 7.0.2
       vite-plus:
         specifier: 'catalog:'
-        version: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
+        version: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
 
   packages/rspress-theme-ui:
     dependencies:
@@ -512,10 +357,10 @@ importers:
     devDependencies:
       '@liangmi/vp-config':
         specifier: 'catalog:'
-        version: 1.0.1(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
+        version: 1.0.1(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
       '@rspress/core':
         specifier: ^2.1.1
-        version: 2.1.1(@rspack/core@2.3.0(@swc/helpers@0.5.23))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1)
+        version: 2.1.1(@rspack/core@2.3.6(@swc/helpers@0.5.24))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3)
       '@types/react':
         specifier: ^19.3.0
         version: 19.3.0
@@ -533,7 +378,7 @@ importers:
         version: 7.0.2
       vite-plus:
         specifier: 'catalog:'
-        version: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
+        version: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
 
 packages:
 
@@ -695,11 +540,20 @@ packages:
   '@emnapi/core@1.11.3':
     resolution: {integrity: sha512-zLpS5asjEb7lq8jYLq37N6XKaE41DIexlY1rF/z4/tIl3wo13Sqm28fRyfIsKZD+NZ8mM5RoKkpW/rBcuoSZSg==}
 
+  '@emnapi/core@2.0.0-beta.3':
+    resolution: {integrity: sha512-KA+gOBtbifRATmUa/Gpf5C2B2EJ0r4brHUT3XSgACeHREcuiObXH56xd+B3fFsEFbUT04VBEe6MuZiCtMp0tQg==}
+
   '@emnapi/runtime@1.11.3':
     resolution: {integrity: sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA==}
 
+  '@emnapi/runtime@2.0.0-beta.3':
+    resolution: {integrity: sha512-ayb/PyyLzpwRyFVxeC0uoEHu59QlB1iWGcGsOpXQcaB/Dc+uGfBmNmpCHp3HmTT0t8lSsMmg3j7+tdJW/TlHjQ==}
+
   '@emnapi/wasi-threads@1.2.3':
     resolution: {integrity: sha512-ELEBe8PsLvvJ6QMr0zLt8ffvOHW/dc1m3CEzNMg7aJUv3bMaoDtw2TXyDAwkYBuroxxuHEwhRTLJSe5sya547g==}
+
+  '@emnapi/wasi-threads@2.2.0':
+    resolution: {integrity: sha512-JP7OYH38Q7+pyTAe14raZHLQIK7BDKbdwji+Xi3pcd/6QkJYQH3SX4wu6EplGrGJWRepoNzedfm0G3B9Z4e9Rw==}
 
   '@exodus/bytes@1.16.0':
     resolution: {integrity: sha512-IcpW84uEn3N7ETtNZMlxKhfl6Pec8rUNGOTBtWbK1FKhJxIFAptZyVrvVRVBimAJxJCgc3PxepxkdWWG4DVzfA==}
@@ -763,6 +617,13 @@ packages:
     peerDependencies:
       '@emnapi/core': ^1.7.1
       '@emnapi/runtime': ^1.7.1
+
+  '@napi-rs/wasm-runtime@1.2.7':
+    resolution: {integrity: sha512-zJccwplOAbgfZju95IUHazLnx9RAPtPN2YGJXI6UbrgeaR9QfPjGrQL6ERkSAtnVCA4Q+83ApGyaX5zdpCaKkQ==}
+    engines: {node: ^20.19.0 || ^22.13.0 || >=23.5.0}
+    peerDependencies:
+      '@emnapi/core': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3
+      '@emnapi/runtime': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3
 
   '@octokit/endpoint@11.0.5':
     resolution: {integrity: sha512-iXa654H3yFafF/ieHkukfbgWo2rmXD2ceD0ZOtrPhw1bc3FDch1d9N/TNs0FQ1/cIbwb7kspUX8jzIs8nzb9DQ==}
@@ -1158,6 +1019,16 @@ packages:
       core-js:
         optional: true
 
+  '@rsbuild/core@2.3.8':
+    resolution: {integrity: sha512-kLTdIPTa1ZRXYFvT6Qeuu8uUACcVUjQvVHNTq/2LddMkcW826y7wV3gHhn689RnKSYZP4BXYgDQA8C/JXwDT2w==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    hasBin: true
+    peerDependencies:
+      core-js: '>= 3.0.0'
+    peerDependenciesMeta:
+      core-js:
+        optional: true
+
   '@rsbuild/plugin-react@2.1.1':
     resolution: {integrity: sha512-tLtUedsRtTLS6M4VtwzI6aakFLOFdgl9Sh1ZNBWvxb0Te3EnHrppaE7UiYEmDUXQDJ50gfr6yyirtxY5N6moyg==}
     peerDependencies:
@@ -1174,8 +1045,79 @@ packages:
       '@rsbuild/core':
         optional: true
 
+  '@rslib/core@1.1.1':
+    resolution: {integrity: sha512-tDizdOjBu5ktzS4/QVN0y4odz6ryp5Ihl+M2DoYpV/82Hhh0h6fkqVKT81qxuQvsXKavz9zeWSOb/VySEat1xg==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    hasBin: true
+    peerDependencies:
+      '@microsoft/api-extractor': ^7
+      typescript: ^5 || ^6 || ^7 || ^7.1.0-0
+    peerDependenciesMeta:
+      '@microsoft/api-extractor':
+        optional: true
+      typescript:
+        optional: true
+
+  '@rslint/core@0.11.0':
+    resolution: {integrity: sha512-FiNV7gZ7XbrYCbb9l+n8ob/6QCKL7XWfl7Gv0Lp1yTk0kDNigorSB1ujEf14mFUw4AVWCcqZk04OimbpN2DeoQ==}
+    hasBin: true
+    peerDependencies:
+      jiti: ^2.7.0
+    peerDependenciesMeta:
+      jiti:
+        optional: true
+
+  '@rslint/native-darwin-arm64@0.11.0':
+    resolution: {integrity: sha512-hDMOeeK1hCcVd5IUYox3SO1a//sHt7E+H5n56I72mvEW538lIYVWieHB04N3+Tz3xoyFFlqPKZIj1rjUu1mx4w==}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@rslint/native-darwin-x64@0.11.0':
+    resolution: {integrity: sha512-FycYeOxgSkpjfhCEY3LL2tGhYwlnjgcNSZrR8ql2P+E8tD8mLMc3R41BB59Z2/rBSbH1A4Bhq6nUDorofpmVfg==}
+    cpu: [x64]
+    os: [darwin]
+
+  '@rslint/native-linux-arm64-gnu@0.11.0':
+    resolution: {integrity: sha512-XtYp8orSwEpLXGMWTZFdhWyQ5AkvPoOKXulOv1IEMkAgj+mdgdgi+HaKLP0F1HeE7Kxx79ubhUEz84qFXmuJvQ==}
+    cpu: [arm64]
+    os: [linux]
+    libc: [glibc]
+
+  '@rslint/native-linux-arm64-musl@0.11.0':
+    resolution: {integrity: sha512-YU8y9OsqZe+e68ecCJLeC78syYVGfNMQviAs0L8/v6BJaNa1nqlhA7ECTThq5zBKVoZT/gBNkp+mEbmilM7vMw==}
+    cpu: [arm64]
+    os: [linux]
+    libc: [musl]
+
+  '@rslint/native-linux-x64-gnu@0.11.0':
+    resolution: {integrity: sha512-381GAWfWB9cfdrQKQDU7uqeF0ixJ9HIDp1SP2iz20ET0wfgWsoZsZq9dQbR7IjJYHSqoqARYm1s0d7dgXFL/KQ==}
+    cpu: [x64]
+    os: [linux]
+    libc: [glibc]
+
+  '@rslint/native-linux-x64-musl@0.11.0':
+    resolution: {integrity: sha512-pgTAfRMWfTstoMMrLBFLhcEMf9lI4h38KV6eXhIgiMhMKh6NCmzdi/1I0+ri1H2va4s9Dik/RtpXwwgDxy+KYg==}
+    cpu: [x64]
+    os: [linux]
+    libc: [musl]
+
+  '@rslint/native-win32-arm64-msvc@0.11.0':
+    resolution: {integrity: sha512-bBSRoGaO1Q3me4fgRWVxTOnPnOgvhILbecwPTae6WjGCkvbf4d9G6HYmsHJERzUxgir1YiA1xbJthTNlTXf3HA==}
+    cpu: [arm64]
+    os: [win32]
+
+  '@rslint/native-win32-x64-msvc@0.11.0':
+    resolution: {integrity: sha512-J9pHCt9JY8vIlfNiPTe39UmoBIIL5F6g8Z3mJ0Wmt/qajkFdzJptQ1KzBvWvTEfCjsTkGsz/QhZ8HtBwNNlXNA==}
+    cpu: [x64]
+    os: [win32]
+
   '@rspack/binding-darwin-arm64@2.3.0':
     resolution: {integrity: sha512-raUm1V29xRm1fPaS2R2qK4Yw5PGo3xooK6Fz2rt74pjJ+UhEUT4ED/8A9Qyf/YW16aMUl58eS5prtth8+UaJSQ==}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@rspack/binding-darwin-arm64@2.3.6':
+    resolution: {integrity: sha512-8IRUGkXoVQrSgSwhmnvSD/DLHzF1h2h+rC6I4UrojdJxHAzVi/mHcDAK8/SDB8dO96YUx+y0HdsoqK5SyrQs9w==}
     cpu: [arm64]
     os: [darwin]
 
@@ -1184,8 +1126,19 @@ packages:
     cpu: [x64]
     os: [darwin]
 
+  '@rspack/binding-darwin-x64@2.3.6':
+    resolution: {integrity: sha512-E4Zc0U1LB0HNgH/fqljFDunrKq4/Xp/IsaMuGg5Sqkv0yFKDLQ3hJRCem8qBrcEFYeFCDrwN37ydYot1fgAoPg==}
+    cpu: [x64]
+    os: [darwin]
+
   '@rspack/binding-linux-arm64-gnu@2.3.0':
     resolution: {integrity: sha512-4qHSxhLkjz6Y2r8nW72IyW0sVC1TglNz5198YFEvokQ/O356mwVk3bCS/yz3IdwPu6v4sXylLDB8cEudRoeKwg==}
+    cpu: [arm64]
+    os: [linux]
+    libc: [glibc]
+
+  '@rspack/binding-linux-arm64-gnu@2.3.6':
+    resolution: {integrity: sha512-vDy9qrdnvRco45nay7atfcVJpnVtOItpxOKxAcSOsxH/fYWcZ7ia5/UCsm4hioXN1KmHBGCFteIkNH1QhyxgGQ==}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
@@ -1196,8 +1149,20 @@ packages:
     os: [linux]
     libc: [musl]
 
+  '@rspack/binding-linux-arm64-musl@2.3.6':
+    resolution: {integrity: sha512-ZrfqhfaiF02amSn/Azr20wXzS0M5FKYVhrc2mOBxaBubjcZWTc04QAThOqZy48HQQH0zo4lIpOzZC8kkNp49Dg==}
+    cpu: [arm64]
+    os: [linux]
+    libc: [musl]
+
   '@rspack/binding-linux-ppc64-gnu@2.3.0':
     resolution: {integrity: sha512-8hI1CiQTQiBxfFevf1jsFoP2PL4jv9Vc4oUG9Q4ryF+xBwqmKSOLgb0MTgiHz0lQ0jg4hbVcb5fR3ZgK0f3lDg==}
+    cpu: [ppc64]
+    os: [linux]
+    libc: [glibc]
+
+  '@rspack/binding-linux-ppc64-gnu@2.3.6':
+    resolution: {integrity: sha512-YnbZBGikzazhwlgSts55Kcym60VWL3koclxdJ1Gd0ymuwt+8c6cwADqNx4/emJTAB1ZQTwunaEM4RTXYXe6nRw==}
     cpu: [ppc64]
     os: [linux]
     libc: [glibc]
@@ -1208,8 +1173,20 @@ packages:
     os: [linux]
     libc: [glibc]
 
+  '@rspack/binding-linux-riscv64-gnu@2.3.6':
+    resolution: {integrity: sha512-7VPwjwU0IA9NpQpB/1dT825t6hPrzkv5pFPEpc1Gd4A6Ot2Y8TLaZBvj4ysiJfEbRpcq2AqLwb9ATO2cH99tPw==}
+    cpu: [riscv64]
+    os: [linux]
+    libc: [glibc]
+
   '@rspack/binding-linux-riscv64-musl@2.3.0':
     resolution: {integrity: sha512-ATJC0MwQmkC+wFyoUtpklemROUaW1IRpf7M6depLaiZXuVN8bx0IMFr/iCL1YBLf5+38NBAXsGwO3/bqYxmdQQ==}
+    cpu: [riscv64]
+    os: [linux]
+    libc: [musl]
+
+  '@rspack/binding-linux-riscv64-musl@2.3.6':
+    resolution: {integrity: sha512-tjIFSjsPnPwFrCuCeaEyLC+IPzHWu7xixZyEk7f1hqpn2rXc6EEvI3IgPqv0/FKAQRkMLWT6j33IXSq8vjMZwA==}
     cpu: [riscv64]
     os: [linux]
     libc: [musl]
@@ -1220,8 +1197,20 @@ packages:
     os: [linux]
     libc: [glibc]
 
+  '@rspack/binding-linux-s390x-gnu@2.3.6':
+    resolution: {integrity: sha512-2ftWvmABqb8UIqJf4M0hI/+qP8+sQlojnnSiu/Vhw3++BzY/e2EjQrdYgX3Vs36//ylZFWiQLFmGobIL+GvftQ==}
+    cpu: [s390x]
+    os: [linux]
+    libc: [glibc]
+
   '@rspack/binding-linux-x64-gnu@2.3.0':
     resolution: {integrity: sha512-XxyrjQXvIjxWIct9ceKUBZdeBbNfZ6OkyAKU62xKuyLCyKiwg7M9LhXvKKfvVyFkK7n10a6t/KeIV8+k+kREoQ==}
+    cpu: [x64]
+    os: [linux]
+    libc: [glibc]
+
+  '@rspack/binding-linux-x64-gnu@2.3.6':
+    resolution: {integrity: sha512-yRC5YFn+upPZAN9Uy+F/+9mNWL+9MeSSDfqPWhp/qmuT/1QqhwU7aEhgLP8zMhEZ1oI+TF58uTTWE12n8t46Ng==}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
@@ -1232,12 +1221,27 @@ packages:
     os: [linux]
     libc: [musl]
 
+  '@rspack/binding-linux-x64-musl@2.3.6':
+    resolution: {integrity: sha512-5T5N1QFxCVsz0ZCBvxh5fE2GnxiXCJeoQSLRIFn3NdWHRWlXwT0V17UTnWakeVbRw5x9DTJA2MKmpV+Kuwlp0w==}
+    cpu: [x64]
+    os: [linux]
+    libc: [musl]
+
   '@rspack/binding-wasm32-wasi@2.3.0':
     resolution: {integrity: sha512-d24u2ShgaRE2DipdiuVvZMZKjSse1LpLeHqs5wqm1q8S9MW6sjE2GwlIErXSKuNymSqf0YlaN/11jjxLb2x2qA==}
     cpu: [wasm32]
 
+  '@rspack/binding-wasm32-wasi@2.3.6':
+    resolution: {integrity: sha512-mpCspU6YHVtbP2XR7kX015Ko6fxZ8pm3uSLWBhlQGNK5EWdm0A8VNuhVX5ggSxRywV0YsuQ9vBRQJLCXraa/qg==}
+    cpu: [wasm32]
+
   '@rspack/binding-win32-arm64-msvc@2.3.0':
     resolution: {integrity: sha512-foalqSBgpsAPCOLd4zxALB7s06uu1YEa7p74rknv2OciF/kd9bGN4tPIpkTTgYPd2Q6KFpae/Vq8zxPSQFDHRA==}
+    cpu: [arm64]
+    os: [win32]
+
+  '@rspack/binding-win32-arm64-msvc@2.3.6':
+    resolution: {integrity: sha512-StfLoBIS1yJbAdeiQOYNrgeqVwm2ddtHAKSEX4UbEFR769/WtUcU5awkUO2IQ87SjqifgZ8iIZQijj8cBRd+2g==}
     cpu: [arm64]
     os: [win32]
 
@@ -1246,16 +1250,41 @@ packages:
     cpu: [ia32]
     os: [win32]
 
+  '@rspack/binding-win32-ia32-msvc@2.3.6':
+    resolution: {integrity: sha512-1YtFfqPnUhYZ7Ja2kaNOkjqaGDXjtuYXRSCK3ESm460dB8UHTOdrngjbITNijLN51ooAEJ/e2uLuCHPkZGp7ZQ==}
+    cpu: [ia32]
+    os: [win32]
+
   '@rspack/binding-win32-x64-msvc@2.3.0':
     resolution: {integrity: sha512-gZyb4zPz8WfGbPLMscY7TX8Y1SDBvQdhHF/Gq1nzt3JEHqYFeZJrQHl0C8atH+PrDK5l7d+lY/qRwfuE+qeJ5A==}
+    cpu: [x64]
+    os: [win32]
+
+  '@rspack/binding-win32-x64-msvc@2.3.6':
+    resolution: {integrity: sha512-bYRnfmwzTrQiVBJ3Zj+Lpr7DIl0OJCefuGn0A92nfjmKWkShNiUnvfUKelNdm8fRozyfv7F8NrUJVWnaKdJy7w==}
     cpu: [x64]
     os: [win32]
 
   '@rspack/binding@2.3.0':
     resolution: {integrity: sha512-rh9S5xvGVs73gdqMDMYXi3SHUfCWIChlL7a8zaYF8+1HLtIgdMyxa100f1ifAKlr8VoyFUv3xrfGLBaoxwjU5g==}
 
+  '@rspack/binding@2.3.6':
+    resolution: {integrity: sha512-pcchxwXZsDy+p0USEqNusOjAESGF52r8Jc5vZRuXQVdvfsxV9N42KTCzkUZhkOW+vWjLMyx4JsuiA7Lm2hKMDw==}
+
   '@rspack/core@2.3.0':
     resolution: {integrity: sha512-1zylQSMl3xo1f57ZqJMHAoVddRv1BSvpQQVIgWjP51AGhLyeHTAfEf0mphb0wb0bOUf5EujpvvO592X9GMf2qQ==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    peerDependencies:
+      '@module-federation/runtime-tools': ^0.24.1 || ^2.0.0
+      '@swc/helpers': ^0.5.23
+    peerDependenciesMeta:
+      '@module-federation/runtime-tools':
+        optional: true
+      '@swc/helpers':
+        optional: true
+
+  '@rspack/core@2.3.6':
+    resolution: {integrity: sha512-R9LKYXj+MgnIJtQ291c/C5d5g8P49yvqx4GFoL3JbsYQ/IhwILT9nmsJ/LGB/FUMq2Suz2nlmOzP7i+9piT1xg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       '@module-federation/runtime-tools': ^0.24.1 || ^2.0.0
@@ -1288,6 +1317,105 @@ packages:
 
   '@rspress/shared@2.1.1':
     resolution: {integrity: sha512-U+OEPt/Ze+ryJdLHvpJJv9hxiRp03rknn5pvhh6v0enjib9SuUrsku/cPzneal3EsNyDZB5kncghpH1iwVKxnA==}
+
+  '@rstackjs/cli-darwin-arm64@0.10.1':
+    resolution: {integrity: sha512-pHk5AOPuhoZbEr9Zw+elF8KfvtvMjhuqHMQkoulTYcTwUJ6YOQprqM73MkUX6jelOomxZqtUPtuSeow64guU9w==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@rstackjs/cli-darwin-x64@0.10.1':
+    resolution: {integrity: sha512-rLsRgEEwCiXY5N33ZHDWr/8pAuKQ0ieoeZXxWA57szx3zLsD2QlwMpglNhKZgXrK6XpL53xM68i8SSmUuP2qUw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [x64]
+    os: [darwin]
+
+  '@rstackjs/cli-linux-arm64-gnu@0.10.1':
+    resolution: {integrity: sha512-9agwrVBoQFb53sdkoek6SBPQV3977eyZ/QbsO+NC13R6c59vXwnR1EYF7B90WoYomG39NYGhQQR/nDqo3ZCwKw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [linux]
+    libc: [glibc]
+
+  '@rstackjs/cli-linux-arm64-musl@0.10.1':
+    resolution: {integrity: sha512-3UcYAulc8SIX4EkmeO785YIH7MUpOQiaSSGlEdTUZR6IGI2Y4qdYfGLkoMkZkf8pLgzqS8fmjrObg3faqLIiTw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [linux]
+    libc: [musl]
+
+  '@rstackjs/cli-linux-ppc64-gnu@0.10.1':
+    resolution: {integrity: sha512-bYE+7Bs5UPoxNlOeVi+hcgWUy2/o5zX7QInkintKHJGjQYjsWL6OGW9vCdHufpodIbZzDpJFrNATXX/KWr+qLw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [ppc64]
+    os: [linux]
+    libc: [glibc]
+
+  '@rstackjs/cli-linux-riscv64-gnu@0.10.1':
+    resolution: {integrity: sha512-I5FRFcYc9C1haddJjTBD6Pp5sRAfrWt+cPF2JCrNQQqm46mBiRbpvURe1BMEYZ4Jv58oGWg4l4MRrPA/HgOCbw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [riscv64]
+    os: [linux]
+    libc: [glibc]
+
+  '@rstackjs/cli-linux-riscv64-musl@0.10.1':
+    resolution: {integrity: sha512-dBkSNOAK6QiLyA00GKom8KORvW/nuUswLc3ZDe0/7FyRe5Hv7j83rOneumgQGaurVz4csIrRwxPPpwH3VySF/Q==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [riscv64]
+    os: [linux]
+    libc: [musl]
+
+  '@rstackjs/cli-linux-s390x-gnu@0.10.1':
+    resolution: {integrity: sha512-MRD0LskIu3ivFXyPgFUiIVDTy8ApehnZAsyCbIsYimb0WTtmxenucHEdDWalgmmxwdhL7TyaVNS07CMUAJ4MNA==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [s390x]
+    os: [linux]
+    libc: [glibc]
+
+  '@rstackjs/cli-linux-x64-gnu@0.10.1':
+    resolution: {integrity: sha512-qfuJGZmVgYBFCFeZ0Yurn+AHHo+1agoKYTnqUeYSSBR1hGq/+hZ6qHCPFbo9uYxG8kE8bTT54cRge/4iJer7fQ==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [x64]
+    os: [linux]
+    libc: [glibc]
+
+  '@rstackjs/cli-linux-x64-musl@0.10.1':
+    resolution: {integrity: sha512-IxgH0obqizN3nW+2eU8/aYHYrYFW4zsmnFSACgChmPDsM/yAwxw6x6o9Xz4HpiK3rNLk174ovtLZ/d2wP05zhQ==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [x64]
+    os: [linux]
+    libc: [musl]
+
+  '@rstackjs/cli-win32-arm64-msvc@0.10.1':
+    resolution: {integrity: sha512-xzVKNlOkC3cHf5moOchTC8BbA7ijOyQRVI9jRkImSTo5xilFCVQ8cKYnbZvodFyBxkcMPMGTs8ETkzSHe8mSXw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [win32]
+
+  '@rstackjs/cli-win32-ia32-msvc@0.10.1':
+    resolution: {integrity: sha512-v9PIdEFJ0cCIhfron5BQZEGDgbygTjUeyC839L/R+mebSWTgWXyE8JuwPt4pUyBfK0DhCtTjz0XVOA6k7Bpz0w==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [ia32]
+    os: [win32]
+
+  '@rstackjs/cli-win32-x64-msvc@0.10.1':
+    resolution: {integrity: sha512-s7GYF6RzxozGsnCMkayXgV7RhtQ3rMrPr2/DKC7A2FaD05ilrs5R6nx3G583mhi7VgzdszBbyd7ybVet1uNfXw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [x64]
+    os: [win32]
+
+  '@rstest/core@1.0.0-beta.2':
+    resolution: {integrity: sha512-FVQ6NGf+ABnwfp3CMWMjE5sgyYQklODXl4sECaNOE6TTamloZ56BP29YKKRwEREET7Aol6c/RcgJMueMLU/7yQ==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    hasBin: true
+    peerDependencies:
+      happy-dom: '>=20.0.0'
+      jsdom: '>=15.0.0'
+    peerDependenciesMeta:
+      happy-dom:
+        optional: true
+      jsdom:
+        optional: true
 
   '@shikijs/core@4.5.0':
     resolution: {integrity: sha512-6CIgwq+bt2JZ3OSjb/nBkkwEf/CfpHcbam+Mg5Pllco7HAGRQ2/EFhZrrJtbyNTgKwknfVS+llsXGygiDGwJWw==}
@@ -1348,8 +1476,103 @@ packages:
     resolution: {integrity: sha512-fCTuZK4QBa+39Oz9l4OGfJfz+GpwCp3AqO7Zch3to99xHPgstVsRFpeQ8LNd2o1Gv8raL2mCFwiaHh7bFSp5DQ==}
     engines: {node: '>=22'}
 
+  '@swc-next/parser-binding-darwin-arm64@0.9.1':
+    resolution: {integrity: sha512-y50NPHrTm7IbudlM3OJgMg1WbVv01MN95UxFkASbwe6V3XYyrjBODJ5ho1Ve2JqqoHQ8V7xC3bkxNCesjLZwrA==}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@swc-next/parser-binding-darwin-x64@0.9.1':
+    resolution: {integrity: sha512-tuNN6nP9TWjBgu0u4nt8rCB4IU05nsBzZdbQvcprPas1Kf2dBFHsPc0VqtvwV5L1ZKYlM20nwmfydP8TfDyiWA==}
+    cpu: [x64]
+    os: [darwin]
+
+  '@swc-next/parser-binding-linux-arm-gnueabihf@0.9.1':
+    resolution: {integrity: sha512-JzRFbmnoyZQ+EY66UK+B4X7AmxuQq4My6DX+R3LjoxyBlmkz8dPljP82w1CqcQeU+FE8K/kTl6Y4y/JETm/LnQ==}
+    cpu: [arm]
+    os: [linux]
+
+  '@swc-next/parser-binding-linux-arm64-gnu@0.9.1':
+    resolution: {integrity: sha512-eOJgvwRLDTUoug7RtjXj0iKqQYj1HzVSXi5EHO95FbFJ0YOtrFMrPTdiZ9eF4c898jch6xBKyiq0/fZqbK2yng==}
+    cpu: [arm64]
+    os: [linux]
+    libc: [glibc]
+
+  '@swc-next/parser-binding-linux-arm64-musl@0.9.1':
+    resolution: {integrity: sha512-sdlJJuddrZs9pt5ZTFySOOfHHpOTY39demzLrkU59v2zetG7b9cB+E/bOLyDD8nK/V2SHMl/E4cBf19ESGXzNg==}
+    cpu: [arm64]
+    os: [linux]
+    libc: [musl]
+
+  '@swc-next/parser-binding-linux-ppc64-gnu@0.9.1':
+    resolution: {integrity: sha512-zFw4fCFy7I2kKRe8HGe8ed4o0gxdwIlFGmCLWBfV4U13lAThCMbx/rPwvhyomY/nd78Y+zfxe/Hycc4CWi367Q==}
+    cpu: [ppc64]
+    os: [linux]
+    libc: [glibc]
+
+  '@swc-next/parser-binding-linux-riscv64-gnu@0.9.1':
+    resolution: {integrity: sha512-JR5NyMlHynXvfniQGZPRny4feLAXg1qvykFmd5Ti332FsFKkrB0Qve9aUN5M/ssxddloiYtln/2KschMBh6w8Q==}
+    cpu: [riscv64]
+    os: [linux]
+    libc: [glibc]
+
+  '@swc-next/parser-binding-linux-riscv64-musl@0.9.1':
+    resolution: {integrity: sha512-ehzy382AugXZRFDzk1j2neJqd6USLIlG7XPixN16HLyKVvV4326khi7pQY82/u5HKdxLIDByzPJ0ia0seYqhvg==}
+    cpu: [riscv64]
+    os: [linux]
+    libc: [musl]
+
+  '@swc-next/parser-binding-linux-s390x-gnu@0.9.1':
+    resolution: {integrity: sha512-eHcWZWAB0lwpYXspk6t5GUM6mGEuaH0zmJgJoWndz5gYDzFmg97ti6YTPdKU2DZfQYkv+gFOFepVscHyHiKl/w==}
+    cpu: [s390x]
+    os: [linux]
+    libc: [glibc]
+
+  '@swc-next/parser-binding-linux-x64-gnu@0.9.1':
+    resolution: {integrity: sha512-Z1u6ZLVDbix9bSAeUunel2zw2pEXdbgIPvqGMLsafWejaI2MDuBNnsLutDVgNMfX9dVewvWoKN3Mo0Ek1tjdfg==}
+    cpu: [x64]
+    os: [linux]
+    libc: [glibc]
+
+  '@swc-next/parser-binding-linux-x64-musl@0.9.1':
+    resolution: {integrity: sha512-nMt1aEr/oetuMgYPVEvq2I0gMSO2hNudH083KPR3EQkHyRJs//lmX49XgGFdumRLLdArhHapedxjtxfAzBmYJQ==}
+    cpu: [x64]
+    os: [linux]
+    libc: [musl]
+
+  '@swc-next/parser-binding-win32-arm64-msvc@0.9.1':
+    resolution: {integrity: sha512-ok0zkCUd04OCOzhIF7rkAwHEHaI3qqwV3wuPzH1l/DmYod5Isftyb3Jy/KdLsFhLBilly5w1JKDVsV6gz5R0Tw==}
+    cpu: [arm64]
+    os: [win32]
+
+  '@swc-next/parser-binding-win32-ia32-msvc@0.9.1':
+    resolution: {integrity: sha512-lLZAECu6lFLGTLoi3gbh4T4ESqu2qGcbAHM7ov7j5gNYgWbxkAF5drQhG04KdmjoBZV0PwBmt9q/SCcHLvJEVg==}
+    cpu: [ia32]
+    os: [win32]
+
+  '@swc-next/parser-binding-win32-x64-msvc@0.9.1':
+    resolution: {integrity: sha512-LSF9NSnkVekafiwdGA+n0vRirJUeiMDF3SjiUOzr5fVOAzsHNU49GUzq/dIOMEttFsWj/WJ6u3qLZSpMKqf8mw==}
+    cpu: [x64]
+    os: [win32]
+
+  '@swc-next/parser@0.9.1':
+    resolution: {integrity: sha512-ijYn2atWK6SIvcYIZyAEVVrEVIOkxdOomOgv8k8B3gAF3YL2zO2/gc0FXBWCIX/ClF9/jW9SZ/imWmrKLUpwIA==}
+    peerDependencies:
+      '@swc-next/parser-binding-wasm': 0.9.1
+    peerDependenciesMeta:
+      '@swc-next/parser-binding-wasm':
+        optional: true
+
+  '@swc-next/types@0.9.1':
+    resolution: {integrity: sha512-+JunsL9Yhy+ZhE/VfeIi5zsVjJ5yi8JtXZzs5MHTfPeSZnRFj4yvurCfgYZoL+1f8K9xwSRU2rSLnPPLFnwbcQ==}
+
+  '@swc-next/walker@0.9.1':
+    resolution: {integrity: sha512-z1jvzuHbgRMnBY157XRv/gomcnpIQOOgG230zxAtrauftp/mzLBSjh04VvSHFWheJCe60SGAFQSQTA1oUG8Evw==}
+
   '@swc/helpers@0.5.23':
     resolution: {integrity: sha512-5lSsMOTXURePglDfvuAQUqkGek9Hg2kksOYay2m0+XR++b2NWYL/4sWyuvVBIs8oKnJaxkdi9whaL/sqN13afw==}
+
+  '@swc/helpers@0.5.24':
+    resolution: {integrity: sha512-6tcXo4kA8HgGO7AVmawB57RYi/piBPYVHVcO6dXjX+SZw8GoHmi262sp4v2Ha2kNP9Cx84qei27yT+fjS1lxgg==}
 
   '@tailwindcss/node@4.3.3':
     resolution: {integrity: sha512-/T8IKEsf9VTU6tLjgC7+sv2mOPtQxzE2jMw7u4Tt40Tx+QSZxpzh95/H6cMKoja9XuW7iMdLJYBB0o9G1CaAgg==}
@@ -2152,6 +2375,11 @@ packages:
 
   ajv-formats@3.0.1:
     resolution: {integrity: sha512-8iUql50EUR+uUcdRQ3HDqa6EVyo3docL8g5WJ3FNcWmu62IbkGUue/pEyLBW8VGKKucTPgqeks4fIU1DA4yowQ==}
+    peerDependencies:
+      ajv: ^8.0.0
+    peerDependenciesMeta:
+      ajv:
+        optional: true
 
   ajv-keywords@5.1.0:
     resolution: {integrity: sha512-YCS/JNFAUyr5vAuhk1DWm1CBxRHW9LbJ2ozWeemrIqpbsqKjHVxYPyi5GC0rjZIT5JxJ3virVTS8wk4i/Z+krw==}
@@ -2274,6 +2502,9 @@ packages:
   chrome-trace-event@1.0.4:
     resolution: {integrity: sha512-rNjApaLzuwaOTjCiT8lSDdGN1APCiqkChLMJxJPWLunPAt5fy8xgU9/jNOchV84wfIxrA0lRQB7oCT8jrn/wrQ==}
     engines: {node: '>=6.0'}
+
+  cjs-module-lexer@2.3.0:
+    resolution: {integrity: sha512-lmNyBzi6iYiqyrExTctfmjd8tInx+dHu9PBomTfH5RXS53c27JMFJgzNv5TyAnm3PgGf+MLy0+Ws41/HlVxdKQ==}
 
   cliui@9.0.1:
     resolution: {integrity: sha512-k7ndgKhwoQveBL+/1tqGJYNz097I7WOvwbmmU2AR5+magtbjPWQTS1C5vzGkBC8Ym8UWRzfKUzUUqFLypY4Q+w==}
@@ -3303,6 +3534,11 @@ packages:
     resolution: {integrity: sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==}
     engines: {node: ^10 || ^12 || >=14}
 
+  prettier@3.10.2:
+    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
+    engines: {node: '>=14'}
+    hasBin: true
+
   pretty-format@27.5.1:
     resolution: {integrity: sha512-Qb1gy5OrP5+zDf2Bvnzdl3jsTf1qXVMazbvCoKhtKqVs4/YK4ozX4gKQJJVyNe+cajNPn0KoC0MC3FUmaHWEmQ==}
     engines: {node: ^10.13.0 || ^12.13.0 || ^14.15.0 || >=15.0.0}
@@ -3453,6 +3689,19 @@ packages:
     resolution: {integrity: sha512-qYg9KP24dD5qka9J47d0aVky0N+b4fTU89LN9iDnjB5waksiC49rvMB0PrUJQGoTmH50XPiqOvAjDfaijGxYZw==}
     engines: {node: '>=8'}
 
+  rsbuild-plugin-dts@1.1.1:
+    resolution: {integrity: sha512-wWi6lK0Ah7RiiXwNUg6JeD14m4xNtSIdlW3IDYJD9Dsr5gDg5c/bqlQLqp+TDZurRFPThOEQB6LbU5fbyJ3OXA==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    peerDependencies:
+      '@microsoft/api-extractor': ^7
+      '@rsbuild/core': ^2.0.0
+      typescript: ^5 || ^6 || ^7 || ^7.1.0-0
+    peerDependenciesMeta:
+      '@microsoft/api-extractor':
+        optional: true
+      typescript:
+        optional: true
+
   rspress-plugin-devkit@1.0.1:
     resolution: {integrity: sha512-uEzS3D/jwDSHN2KAHvoQDiia4+gov5t4ZHv+YP1Iu11TRJ/0dlDjao4QXrPEIgCPJ1MHvMHfkpIJecn/h3ilVA==}
     peerDependencies:
@@ -3462,6 +3711,16 @@ packages:
     resolution: {integrity: sha512-dBIeDsjbAvnRj4urxWYVlZB1hBe/H0WiPZqmEz8OJBkf7SwfHHzhOIJl3uQ5ngWLbHf9L1NqOBre63ImbGBouA==}
     peerDependencies:
       '@rspress/core': ^2.0.0-rc.4 || ^2.0.0
+
+  rstack@0.10.1:
+    resolution: {integrity: sha512-2W1bSddEmWYmnnywbjgirpq9Q7FSl0rq8gj3WesOsNf8gqtTSsQHRru7vN20p83QSdKt7g8UBRcJVrGTWZkr+g==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    hasBin: true
+    peerDependencies:
+      '@rspress/core': ^2.0.17 || ^2.1.0-beta.1
+    peerDependenciesMeta:
+      '@rspress/core':
+        optional: true
 
   rxjs@7.8.2:
     resolution: {integrity: sha512-dhKf903U/PQZY6boNNtAGdWbG85WAbjT/1xYoZIC7FAY0yWapOBQVsVrDl58W86//e1VpMNBtRV4MaXfdMySFA==}
@@ -3782,11 +4041,6 @@ packages:
     engines: {node: '>=16.20.0'}
     hasBin: true
 
-  uglify-js@3.19.3:
-    resolution: {integrity: sha512-v3Xu+yuwBXisp6QYTcH4UbH+xYJXqnq2m/LtQVWKWzYc1iehYnLixoQDN9FH6/j9/oybfd6W9Ghwkl8+UMKTKQ==}
-    engines: {node: '>=0.8.0'}
-    hasBin: true
-
   unconfig-core@7.5.0:
     resolution: {integrity: sha512-Su3FauozOGP44ZmKdHy2oE6LPjk51M/TRRjHv2HNCWiDvfvCoxC2lno6jevMA91MYAdCdwP05QnWdWpSbncX/w==}
 
@@ -3965,18 +4219,6 @@ packages:
   wrap-ansi@9.0.2:
     resolution: {integrity: sha512-42AtmgqjV+X1VpdOfyTGOYRi0/zsoLqtXQckTmqTeybT+BDIbM/Guxo7x3pE2vtpr1ok6xRqM9OpBe+Jyoqyww==}
     engines: {node: '>=18'}
-
-  ws@8.22.0:
-    resolution: {integrity: sha512-Ydggc987+RO0AnWtZ/7Wq9FtNvcrL1b/RO0ud9mWjUPgDrsAAwQSF51sm2hm1XofbU/4jkpGEsLFsZZxU+1DOg==}
-    engines: {node: '>=10.0.0'}
-    peerDependencies:
-      bufferutil: ^4.0.1
-      utf-8-validate: '>=5.0.2'
-    peerDependenciesMeta:
-      bufferutil:
-        optional: true
-      utf-8-validate:
-        optional: true
 
   ws@8.23.1:
     resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
@@ -4240,12 +4482,28 @@ snapshots:
       tslib: 2.8.1
     optional: true
 
+  '@emnapi/core@2.0.0-beta.3':
+    dependencies:
+      '@emnapi/wasi-threads': 2.2.0
+      tslib: 2.8.1
+    optional: true
+
   '@emnapi/runtime@1.11.3':
     dependencies:
       tslib: 2.8.1
     optional: true
 
+  '@emnapi/runtime@2.0.0-beta.3':
+    dependencies:
+      tslib: 2.8.1
+    optional: true
+
   '@emnapi/wasi-threads@1.2.3':
+    dependencies:
+      tslib: 2.8.1
+    optional: true
+
+  '@emnapi/wasi-threads@2.2.0':
     dependencies:
       tslib: 2.8.1
     optional: true
@@ -4286,11 +4544,11 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@liangmi/vp-config@1.0.1(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))':
+  '@liangmi/vp-config@1.0.1(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))':
     dependencies:
-      '@oxlint-flat-config/composer': 0.3.1(oxlint-flat-config@0.4.0(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
-      oxlint-flat-config: 0.4.0(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
-      vite-plus: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
+      '@oxlint-flat-config/composer': 0.3.1(oxlint-flat-config@0.4.0(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
+      oxlint-flat-config: 0.4.0(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
+      vite-plus: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
     transitivePeerDependencies:
       - oxlint
 
@@ -4300,7 +4558,7 @@ snapshots:
     dependencies:
       '@lit-labs/ssr-dom-shim': 1.6.0
 
-  '@mdx-js/mdx@3.1.1(supports-color@8.1.1)':
+  '@mdx-js/mdx@3.1.1':
     dependencies:
       '@types/estree': 1.0.9
       '@types/estree-jsx': 1.0.5
@@ -4312,14 +4570,14 @@ snapshots:
       estree-util-is-identifier-name: 3.0.0
       estree-util-scope: 1.0.1
       estree-walker: 3.0.3
-      hast-util-to-jsx-runtime: 2.3.7(supports-color@8.1.1)
+      hast-util-to-jsx-runtime: 2.3.7
       markdown-extensions: 2.0.0
       recma-build-jsx: 1.0.0
       recma-jsx: 1.0.1(acorn@8.19.0)
       recma-stringify: 1.0.0
-      rehype-recma: 1.0.0(supports-color@8.1.1)
-      remark-mdx: 3.1.1(supports-color@8.1.1)
-      remark-parse: 11.0.0(supports-color@8.1.1)
+      rehype-recma: 1.0.0
+      remark-mdx: 3.1.1
+      remark-parse: 11.0.0
       remark-rehype: 11.1.2
       source-map: 0.7.6
       unified: 11.0.5
@@ -4340,6 +4598,13 @@ snapshots:
     dependencies:
       '@emnapi/core': 1.11.3
       '@emnapi/runtime': 1.11.3
+      '@tybys/wasm-util': 0.10.4
+    optional: true
+
+  '@napi-rs/wasm-runtime@1.2.7(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)':
+    dependencies:
+      '@emnapi/core': 2.0.0-beta.3
+      '@emnapi/runtime': 2.0.0-beta.3
       '@tybys/wasm-util': 0.10.4
     optional: true
 
@@ -4438,12 +4703,12 @@ snapshots:
   '@oxfmt/binding-win32-x64-msvc@0.81.0':
     optional: true
 
-  '@oxlint-flat-config/composer@0.3.1(oxlint-flat-config@0.4.0(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))':
+  '@oxlint-flat-config/composer@0.3.1(oxlint-flat-config@0.4.0(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))':
     dependencies:
-      oxlint-flat-config: 0.4.0(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
+      oxlint-flat-config: 0.4.0(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
     optionalDependencies:
-      oxlint: 1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
-      vite-plus: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
+      oxlint: 1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
+      vite-plus: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
 
   '@oxlint/binding-android-arm-eabi@1.96.0':
     optional: true
@@ -4576,52 +4841,147 @@ snapshots:
     transitivePeerDependencies:
       - '@module-federation/runtime-tools'
 
-  '@rsbuild/plugin-react@2.1.1(@rsbuild/core@2.3.0(core-js@3.42.0))(@rspack/core@2.3.0(@swc/helpers@0.5.23))':
+  '@rsbuild/core@2.3.8(core-js@3.42.0)':
     dependencies:
-      '@rspack/plugin-react-refresh': 2.0.2(@rspack/core@2.3.0(@swc/helpers@0.5.23))(react-refresh@0.19.0)
+      '@rspack/core': 2.3.6(@swc/helpers@0.5.24)
+      '@swc/helpers': 0.5.24
+    optionalDependencies:
+      core-js: 3.42.0
+    transitivePeerDependencies:
+      - '@module-federation/runtime-tools'
+
+  '@rsbuild/plugin-react@2.1.1(@rsbuild/core@2.3.0(core-js@3.42.0))(@rspack/core@2.3.6(@swc/helpers@0.5.23))':
+    dependencies:
+      '@rspack/plugin-react-refresh': 2.0.2(@rspack/core@2.3.6(@swc/helpers@0.5.23))(react-refresh@0.19.0)
       react-refresh: 0.19.0
     optionalDependencies:
       '@rsbuild/core': 2.3.0(core-js@3.42.0)
     transitivePeerDependencies:
       - '@rspack/core'
 
-  '@rsbuild/plugin-tailwindcss@2.0.3(@rsbuild/core@2.3.0(core-js@3.42.0))(@rspack/core@2.3.0(@swc/helpers@0.5.23))(webpack@5.112.2(lightningcss@1.33.0)(postcss@8.5.31)(uglify-js@3.19.3))':
+  '@rsbuild/plugin-react@2.1.1(@rsbuild/core@2.3.0(core-js@3.42.0))(@rspack/core@2.3.6(@swc/helpers@0.5.24))':
     dependencies:
-      '@tailwindcss/webpack': 4.3.3(@rspack/core@2.3.0(@swc/helpers@0.5.23))(webpack@5.112.2(lightningcss@1.33.0)(postcss@8.5.31)(uglify-js@3.19.3))
+      '@rspack/plugin-react-refresh': 2.0.2(@rspack/core@2.3.6(@swc/helpers@0.5.24))(react-refresh@0.19.0)
+      react-refresh: 0.19.0
     optionalDependencies:
       '@rsbuild/core': 2.3.0(core-js@3.42.0)
     transitivePeerDependencies:
       - '@rspack/core'
+
+  '@rsbuild/plugin-tailwindcss@2.0.3(@rsbuild/core@2.3.8(core-js@3.42.0))(@rspack/core@2.3.6(@swc/helpers@0.5.24))(webpack@5.112.2)':
+    dependencies:
+      '@tailwindcss/webpack': 4.3.3(@rspack/core@2.3.6(@swc/helpers@0.5.24))(webpack@5.112.2)
+    optionalDependencies:
+      '@rsbuild/core': 2.3.8(core-js@3.42.0)
+    transitivePeerDependencies:
+      - '@rspack/core'
       - webpack
 
+  '@rslib/core@1.1.1(core-js@3.42.0)(typescript@7.0.2)':
+    dependencies:
+      '@rsbuild/core': 2.3.8(core-js@3.42.0)
+      rsbuild-plugin-dts: 1.1.1(@rsbuild/core@2.3.8(core-js@3.42.0))(typescript@7.0.2)
+    optionalDependencies:
+      typescript: 7.0.2
+    transitivePeerDependencies:
+      - '@module-federation/runtime-tools'
+      - '@swc-next/parser-binding-wasm'
+      - core-js
+
+  '@rslint/core@0.11.0(jiti@2.7.0)':
+    optionalDependencies:
+      '@rslint/native-darwin-arm64': 0.11.0
+      '@rslint/native-darwin-x64': 0.11.0
+      '@rslint/native-linux-arm64-gnu': 0.11.0
+      '@rslint/native-linux-arm64-musl': 0.11.0
+      '@rslint/native-linux-x64-gnu': 0.11.0
+      '@rslint/native-linux-x64-musl': 0.11.0
+      '@rslint/native-win32-arm64-msvc': 0.11.0
+      '@rslint/native-win32-x64-msvc': 0.11.0
+      jiti: 2.7.0
+
+  '@rslint/native-darwin-arm64@0.11.0':
+    optional: true
+
+  '@rslint/native-darwin-x64@0.11.0':
+    optional: true
+
+  '@rslint/native-linux-arm64-gnu@0.11.0':
+    optional: true
+
+  '@rslint/native-linux-arm64-musl@0.11.0':
+    optional: true
+
+  '@rslint/native-linux-x64-gnu@0.11.0':
+    optional: true
+
+  '@rslint/native-linux-x64-musl@0.11.0':
+    optional: true
+
+  '@rslint/native-win32-arm64-msvc@0.11.0':
+    optional: true
+
+  '@rslint/native-win32-x64-msvc@0.11.0':
+    optional: true
+
   '@rspack/binding-darwin-arm64@2.3.0':
+    optional: true
+
+  '@rspack/binding-darwin-arm64@2.3.6':
     optional: true
 
   '@rspack/binding-darwin-x64@2.3.0':
     optional: true
 
+  '@rspack/binding-darwin-x64@2.3.6':
+    optional: true
+
   '@rspack/binding-linux-arm64-gnu@2.3.0':
+    optional: true
+
+  '@rspack/binding-linux-arm64-gnu@2.3.6':
     optional: true
 
   '@rspack/binding-linux-arm64-musl@2.3.0':
     optional: true
 
+  '@rspack/binding-linux-arm64-musl@2.3.6':
+    optional: true
+
   '@rspack/binding-linux-ppc64-gnu@2.3.0':
+    optional: true
+
+  '@rspack/binding-linux-ppc64-gnu@2.3.6':
     optional: true
 
   '@rspack/binding-linux-riscv64-gnu@2.3.0':
     optional: true
 
+  '@rspack/binding-linux-riscv64-gnu@2.3.6':
+    optional: true
+
   '@rspack/binding-linux-riscv64-musl@2.3.0':
+    optional: true
+
+  '@rspack/binding-linux-riscv64-musl@2.3.6':
     optional: true
 
   '@rspack/binding-linux-s390x-gnu@2.3.0':
     optional: true
 
+  '@rspack/binding-linux-s390x-gnu@2.3.6':
+    optional: true
+
   '@rspack/binding-linux-x64-gnu@2.3.0':
     optional: true
 
+  '@rspack/binding-linux-x64-gnu@2.3.6':
+    optional: true
+
   '@rspack/binding-linux-x64-musl@2.3.0':
+    optional: true
+
+  '@rspack/binding-linux-x64-musl@2.3.6':
     optional: true
 
   '@rspack/binding-wasm32-wasi@2.3.0':
@@ -4631,13 +4991,29 @@ snapshots:
       '@napi-rs/wasm-runtime': 1.1.6(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
     optional: true
 
+  '@rspack/binding-wasm32-wasi@2.3.6':
+    dependencies:
+      '@emnapi/core': 2.0.0-beta.3
+      '@emnapi/runtime': 2.0.0-beta.3
+      '@napi-rs/wasm-runtime': 1.2.7(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
+    optional: true
+
   '@rspack/binding-win32-arm64-msvc@2.3.0':
+    optional: true
+
+  '@rspack/binding-win32-arm64-msvc@2.3.6':
     optional: true
 
   '@rspack/binding-win32-ia32-msvc@2.3.0':
     optional: true
 
+  '@rspack/binding-win32-ia32-msvc@2.3.6':
+    optional: true
+
   '@rspack/binding-win32-x64-msvc@2.3.0':
+    optional: true
+
+  '@rspack/binding-win32-x64-msvc@2.3.6':
     optional: true
 
   '@rspack/binding@2.3.0':
@@ -4657,25 +5033,61 @@ snapshots:
       '@rspack/binding-win32-ia32-msvc': 2.3.0
       '@rspack/binding-win32-x64-msvc': 2.3.0
 
+  '@rspack/binding@2.3.6':
+    optionalDependencies:
+      '@rspack/binding-darwin-arm64': 2.3.6
+      '@rspack/binding-darwin-x64': 2.3.6
+      '@rspack/binding-linux-arm64-gnu': 2.3.6
+      '@rspack/binding-linux-arm64-musl': 2.3.6
+      '@rspack/binding-linux-ppc64-gnu': 2.3.6
+      '@rspack/binding-linux-riscv64-gnu': 2.3.6
+      '@rspack/binding-linux-riscv64-musl': 2.3.6
+      '@rspack/binding-linux-s390x-gnu': 2.3.6
+      '@rspack/binding-linux-x64-gnu': 2.3.6
+      '@rspack/binding-linux-x64-musl': 2.3.6
+      '@rspack/binding-wasm32-wasi': 2.3.6
+      '@rspack/binding-win32-arm64-msvc': 2.3.6
+      '@rspack/binding-win32-ia32-msvc': 2.3.6
+      '@rspack/binding-win32-x64-msvc': 2.3.6
+
   '@rspack/core@2.3.0(@swc/helpers@0.5.23)':
     dependencies:
       '@rspack/binding': 2.3.0
     optionalDependencies:
       '@swc/helpers': 0.5.23
 
-  '@rspack/plugin-react-refresh@2.0.2(@rspack/core@2.3.0(@swc/helpers@0.5.23))(react-refresh@0.19.0)':
+  '@rspack/core@2.3.6(@swc/helpers@0.5.23)':
+    dependencies:
+      '@rspack/binding': 2.3.6
+    optionalDependencies:
+      '@swc/helpers': 0.5.23
+    optional: true
+
+  '@rspack/core@2.3.6(@swc/helpers@0.5.24)':
+    dependencies:
+      '@rspack/binding': 2.3.6
+    optionalDependencies:
+      '@swc/helpers': 0.5.24
+
+  '@rspack/plugin-react-refresh@2.0.2(@rspack/core@2.3.6(@swc/helpers@0.5.23))(react-refresh@0.19.0)':
     dependencies:
       react-refresh: 0.19.0
     optionalDependencies:
-      '@rspack/core': 2.3.0(@swc/helpers@0.5.23)
+      '@rspack/core': 2.3.6(@swc/helpers@0.5.23)
 
-  '@rspress/core@2.1.1(@rspack/core@2.3.0(@swc/helpers@0.5.23))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1)':
+  '@rspack/plugin-react-refresh@2.0.2(@rspack/core@2.3.6(@swc/helpers@0.5.24))(react-refresh@0.19.0)':
     dependencies:
-      '@mdx-js/mdx': 3.1.1(supports-color@8.1.1)
+      react-refresh: 0.19.0
+    optionalDependencies:
+      '@rspack/core': 2.3.6(@swc/helpers@0.5.24)
+
+  '@rspress/core@2.1.1(@rspack/core@2.3.6(@swc/helpers@0.5.23))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3)':
+    dependencies:
+      '@mdx-js/mdx': 3.1.1
       '@mdx-js/react': 3.1.1(@types/react@19.3.0)(react@19.3.1)
       '@rsbuild/core': 2.3.0(core-js@3.42.0)
-      '@rsbuild/plugin-react': 2.1.1(@rsbuild/core@2.3.0(core-js@3.42.0))(@rspack/core@2.3.0(@swc/helpers@0.5.23))
-      '@rspress/shared': 2.1.1(core-js@3.42.0)(supports-color@8.1.1)
+      '@rsbuild/plugin-react': 2.1.1(@rsbuild/core@2.3.0(core-js@3.42.0))(@rspack/core@2.3.6(@swc/helpers@0.5.23))
+      '@rspress/shared': 2.1.1(core-js@3.42.0)
       '@shikijs/rehype': 4.5.0
       '@shikijs/transformers': 4.6.0
       '@types/mdast': 4.0.4
@@ -4686,9 +5098,9 @@ snapshots:
       copy-to-clipboard: 3.3.3
       flexsearch: 0.8.212
       hast-util-heading-rank: 3.0.0
-      hast-util-to-jsx-runtime: 2.3.7(supports-color@8.1.1)
-      mdast-util-mdx: 3.0.0(supports-color@8.1.1)
-      mdast-util-mdxjs-esm: 2.0.1(supports-color@8.1.1)
+      hast-util-to-jsx-runtime: 2.3.7
+      mdast-util-mdx: 3.0.0
+      mdast-util-mdxjs-esm: 2.0.1
       medium-zoom: 1.1.2
       nprogress: 0.2.0
       react: 19.3.1
@@ -4698,11 +5110,11 @@ snapshots:
       react-router-dom: 7.18.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       rehype-external-links: 3.0.0
       rehype-raw: 7.0.0
-      remark-cjk-friendly: 2.3.3(@types/mdast@4.0.4)(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(unified@11.0.5)
-      remark-cjk-friendly-gfm-strikethrough: 2.3.2(@types/mdast@4.0.4)(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1)(unified@11.0.5)
-      remark-gfm: 4.0.1(supports-color@8.1.1)
-      remark-mdx: 3.1.1(supports-color@8.1.1)
-      remark-parse: 11.0.0(supports-color@8.1.1)
+      remark-cjk-friendly: 2.3.3(@types/mdast@4.0.4)(micromark-util-types@2.0.3)(micromark@4.0.3)(unified@11.0.5)
+      remark-cjk-friendly-gfm-strikethrough: 2.3.2(@types/mdast@4.0.4)(micromark-util-types@2.0.3)(micromark@4.0.3)(unified@11.0.5)
+      remark-gfm: 4.0.1
+      remark-mdx: 3.1.1
+      remark-parse: 11.0.0
       remark-stringify: 11.0.0
       scroll-into-view-if-needed: 3.1.0
       shiki: 4.5.0
@@ -4718,22 +5130,122 @@ snapshots:
       - micromark-util-types
       - supports-color
 
-  '@rspress/plugin-rss@2.1.0-beta.2(@rspress/core@2.1.1(@rspack/core@2.3.0(@swc/helpers@0.5.23))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1))':
+  '@rspress/core@2.1.1(@rspack/core@2.3.6(@swc/helpers@0.5.24))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3)':
     dependencies:
-      '@rspress/core': 2.1.1(@rspack/core@2.3.0(@swc/helpers@0.5.23))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@mdx-js/mdx': 3.1.1
+      '@mdx-js/react': 3.1.1(@types/react@19.3.0)(react@19.3.1)
+      '@rsbuild/core': 2.3.0(core-js@3.42.0)
+      '@rsbuild/plugin-react': 2.1.1(@rsbuild/core@2.3.0(core-js@3.42.0))(@rspack/core@2.3.6(@swc/helpers@0.5.24))
+      '@rspress/shared': 2.1.1(core-js@3.42.0)
+      '@shikijs/rehype': 4.5.0
+      '@shikijs/transformers': 4.6.0
+      '@types/mdast': 4.0.4
+      '@types/react': 19.3.0
+      '@unhead/react': 2.1.17(react@19.3.1)
+      body-scroll-lock: 4.0.0-beta.0
+      clsx: 2.1.1
+      copy-to-clipboard: 3.3.3
+      flexsearch: 0.8.212
+      hast-util-heading-rank: 3.0.0
+      hast-util-to-jsx-runtime: 2.3.7
+      mdast-util-mdx: 3.0.0
+      mdast-util-mdxjs-esm: 2.0.1
+      medium-zoom: 1.1.2
+      nprogress: 0.2.0
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+      react-lazy-with-preload: 2.2.1
+      react-render-to-markdown: 19.1.0(react@19.3.1)
+      react-router-dom: 7.18.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      rehype-external-links: 3.0.0
+      rehype-raw: 7.0.0
+      remark-cjk-friendly: 2.3.3(@types/mdast@4.0.4)(micromark-util-types@2.0.3)(micromark@4.0.3)(unified@11.0.5)
+      remark-cjk-friendly-gfm-strikethrough: 2.3.2(@types/mdast@4.0.4)(micromark-util-types@2.0.3)(micromark@4.0.3)(unified@11.0.5)
+      remark-gfm: 4.0.1
+      remark-mdx: 3.1.1
+      remark-parse: 11.0.0
+      remark-stringify: 11.0.0
+      scroll-into-view-if-needed: 3.1.0
+      shiki: 4.5.0
+      unified: 11.0.5
+      unist-util-visit: 5.2.0
+      unist-util-visit-children: 3.0.0
+      vfile: 6.0.3
+    transitivePeerDependencies:
+      - '@module-federation/runtime-tools'
+      - '@rspack/core'
+      - core-js
+      - micromark
+      - micromark-util-types
+      - supports-color
+
+  '@rspress/plugin-rss@2.1.0-beta.2(@rspress/core@2.1.1(@rspack/core@2.3.6(@swc/helpers@0.5.24))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3))':
+    dependencies:
+      '@rspress/core': 2.1.1(@rspack/core@2.3.6(@swc/helpers@0.5.24))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3)
       feed: 5.2.1
 
-  '@rspress/shared@2.1.1(core-js@3.42.0)(supports-color@8.1.1)':
+  '@rspress/shared@2.1.1(core-js@3.42.0)':
     dependencies:
       '@rsbuild/core': 2.3.0(core-js@3.42.0)
       '@shikijs/rehype': 4.5.0
       '@types/react': 19.3.0
-      mdast-util-mdx-jsx: 3.2.0(supports-color@8.1.1)
+      mdast-util-mdx-jsx: 3.2.0
       unified: 11.0.5
     transitivePeerDependencies:
       - '@module-federation/runtime-tools'
       - core-js
       - supports-color
+
+  '@rstackjs/cli-darwin-arm64@0.10.1':
+    optional: true
+
+  '@rstackjs/cli-darwin-x64@0.10.1':
+    optional: true
+
+  '@rstackjs/cli-linux-arm64-gnu@0.10.1':
+    optional: true
+
+  '@rstackjs/cli-linux-arm64-musl@0.10.1':
+    optional: true
+
+  '@rstackjs/cli-linux-ppc64-gnu@0.10.1':
+    optional: true
+
+  '@rstackjs/cli-linux-riscv64-gnu@0.10.1':
+    optional: true
+
+  '@rstackjs/cli-linux-riscv64-musl@0.10.1':
+    optional: true
+
+  '@rstackjs/cli-linux-s390x-gnu@0.10.1':
+    optional: true
+
+  '@rstackjs/cli-linux-x64-gnu@0.10.1':
+    optional: true
+
+  '@rstackjs/cli-linux-x64-musl@0.10.1':
+    optional: true
+
+  '@rstackjs/cli-win32-arm64-msvc@0.10.1':
+    optional: true
+
+  '@rstackjs/cli-win32-ia32-msvc@0.10.1':
+    optional: true
+
+  '@rstackjs/cli-win32-x64-msvc@0.10.1':
+    optional: true
+
+  '@rstest/core@1.0.0-beta.2(core-js@3.42.0)(happy-dom@21.0.4)(jsdom@27.4.0)':
+    dependencies:
+      '@rsbuild/core': 2.3.8(core-js@3.42.0)
+      '@types/chai': 5.2.3
+      cjs-module-lexer: 2.3.0
+    optionalDependencies:
+      happy-dom: 21.0.4
+      jsdom: 27.4.0
+    transitivePeerDependencies:
+      - '@module-federation/runtime-tools'
+      - core-js
 
   '@shikijs/core@4.5.0':
     dependencies:
@@ -4814,9 +5326,76 @@ snapshots:
 
   '@simple-libs/stream-utils@2.0.0': {}
 
+  '@swc-next/parser-binding-darwin-arm64@0.9.1':
+    optional: true
+
+  '@swc-next/parser-binding-darwin-x64@0.9.1':
+    optional: true
+
+  '@swc-next/parser-binding-linux-arm-gnueabihf@0.9.1':
+    optional: true
+
+  '@swc-next/parser-binding-linux-arm64-gnu@0.9.1':
+    optional: true
+
+  '@swc-next/parser-binding-linux-arm64-musl@0.9.1':
+    optional: true
+
+  '@swc-next/parser-binding-linux-ppc64-gnu@0.9.1':
+    optional: true
+
+  '@swc-next/parser-binding-linux-riscv64-gnu@0.9.1':
+    optional: true
+
+  '@swc-next/parser-binding-linux-riscv64-musl@0.9.1':
+    optional: true
+
+  '@swc-next/parser-binding-linux-s390x-gnu@0.9.1':
+    optional: true
+
+  '@swc-next/parser-binding-linux-x64-gnu@0.9.1':
+    optional: true
+
+  '@swc-next/parser-binding-linux-x64-musl@0.9.1':
+    optional: true
+
+  '@swc-next/parser-binding-win32-arm64-msvc@0.9.1':
+    optional: true
+
+  '@swc-next/parser-binding-win32-ia32-msvc@0.9.1':
+    optional: true
+
+  '@swc-next/parser-binding-win32-x64-msvc@0.9.1':
+    optional: true
+
+  '@swc-next/parser@0.9.1':
+    dependencies:
+      '@swc-next/types': 0.9.1
+    optionalDependencies:
+      '@swc-next/parser-binding-darwin-arm64': 0.9.1
+      '@swc-next/parser-binding-darwin-x64': 0.9.1
+      '@swc-next/parser-binding-linux-arm-gnueabihf': 0.9.1
+      '@swc-next/parser-binding-linux-arm64-gnu': 0.9.1
+      '@swc-next/parser-binding-linux-arm64-musl': 0.9.1
+      '@swc-next/parser-binding-linux-ppc64-gnu': 0.9.1
+      '@swc-next/parser-binding-linux-riscv64-gnu': 0.9.1
+      '@swc-next/parser-binding-linux-riscv64-musl': 0.9.1
+      '@swc-next/parser-binding-linux-s390x-gnu': 0.9.1
+      '@swc-next/parser-binding-linux-x64-gnu': 0.9.1
+      '@swc-next/parser-binding-linux-x64-musl': 0.9.1
+      '@swc-next/parser-binding-win32-arm64-msvc': 0.9.1
+      '@swc-next/parser-binding-win32-ia32-msvc': 0.9.1
+      '@swc-next/parser-binding-win32-x64-msvc': 0.9.1
+
+  '@swc-next/types@0.9.1': {}
+
+  '@swc-next/walker@0.9.1': {}
+
   '@swc/helpers@0.5.23':
     dependencies:
       tslib: 2.8.1
+
+  '@swc/helpers@0.5.24': {}
 
   '@tailwindcss/node@4.3.3':
     dependencies:
@@ -4879,15 +5458,15 @@ snapshots:
       '@tailwindcss/oxide-win32-arm64-msvc': 4.3.3
       '@tailwindcss/oxide-win32-x64-msvc': 4.3.3
 
-  '@tailwindcss/webpack@4.3.3(@rspack/core@2.3.0(@swc/helpers@0.5.23))(webpack@5.112.2(lightningcss@1.33.0)(postcss@8.5.31)(uglify-js@3.19.3))':
+  '@tailwindcss/webpack@4.3.3(@rspack/core@2.3.6(@swc/helpers@0.5.24))(webpack@5.112.2)':
     dependencies:
       '@alloc/quick-lru': 5.3.0
       '@tailwindcss/node': 4.3.3
       '@tailwindcss/oxide': 4.3.3
       tailwindcss: 4.3.3
     optionalDependencies:
-      '@rspack/core': 2.3.0(@swc/helpers@0.5.23)
-      webpack: 5.112.2(lightningcss@1.33.0)(postcss@8.5.31)(uglify-js@3.19.3)
+      '@rspack/core': 2.3.6(@swc/helpers@0.5.24)
+      webpack: 5.112.2
 
   '@testing-library/dom@10.4.2':
     dependencies:
@@ -5071,19 +5650,7 @@ snapshots:
       '@testing-library/dom': 10.4.2
       '@testing-library/user-event': 14.6.14(@testing-library/dom@10.4.2)
       '@vitest/browser': 5.1.2(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.6)(jiti@2.7.0)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))(vitest@5.1.2)
-      vitest: 5.1.2(@types/node@26.6.6)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.6)(jiti@2.7.0)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))(happy-dom@21.0.4)(jsdom@27.4.0(supports-color@8.1.1))
-    transitivePeerDependencies:
-      - bufferutil
-      - msw
-      - utf-8-validate
-      - vite
-
-  '@vitest/browser-preview@5.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.6)(jiti@2.7.0)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@7.0.2)(yaml@2.9.1))(vitest@5.1.2)':
-    dependencies:
-      '@testing-library/dom': 10.4.2
-      '@testing-library/user-event': 14.6.14(@testing-library/dom@10.4.2)
-      '@vitest/browser': 5.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.6)(jiti@2.7.0)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@7.0.2)(yaml@2.9.1))(vitest@5.1.2)
-      vitest: 5.1.2(@types/node@26.6.6)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.6)(jiti@2.7.0)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@7.0.2)(yaml@2.9.1))(happy-dom@21.0.4)(jsdom@27.4.0(supports-color@8.1.1))
+      vitest: 5.1.2(@types/node@26.6.6)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.6)(jiti@2.7.0)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))(happy-dom@21.0.4)(jsdom@27.4.0)
     transitivePeerDependencies:
       - bufferutil
       - msw
@@ -5100,7 +5667,7 @@ snapshots:
       pngjs: 7.0.0
       sirv: 3.0.2
       tinyrainbow: 3.2.0
-      vitest: 5.1.2(@types/node@26.6.6)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.6)(jiti@2.7.0)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))(happy-dom@21.0.4)(jsdom@27.4.0(supports-color@8.1.1))
+      vitest: 5.1.2(@types/node@26.6.6)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.6)(jiti@2.7.0)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))(happy-dom@21.0.4)(jsdom@27.4.0)
       ws: 8.23.1
     transitivePeerDependencies:
       - bufferutil
@@ -5111,14 +5678,14 @@ snapshots:
   '@vitest/browser@5.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.6)(jiti@2.7.0)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@7.0.2)(yaml@2.9.1))(vitest@5.1.2)':
     dependencies:
       '@blazediff/core': 1.10.0
-      '@vitest/mocker': 5.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.6)(jiti@2.7.0)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@7.0.2)(yaml@2.9.1))
+      '@vitest/mocker': 5.1.2(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.6)(jiti@2.7.0)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
       '@vitest/ui': 5.1.2(vitest@5.1.2)
       '@vitest/utils': 5.1.2
       magic-string: 1.4.5
       pngjs: 7.0.0
       sirv: 3.0.2
       tinyrainbow: 3.2.0
-      vitest: 5.1.2(@types/node@26.6.6)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.6)(jiti@2.7.0)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@7.0.2)(yaml@2.9.1))(happy-dom@21.0.4)(jsdom@27.4.0(supports-color@8.1.1))
+      vitest: 5.1.2(@types/node@26.6.6)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.6)(jiti@2.7.0)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))(happy-dom@21.0.4)(jsdom@27.4.0)
       ws: 8.23.1
     transitivePeerDependencies:
       - bufferutil
@@ -5165,7 +5732,7 @@ snapshots:
       pathe: 2.0.3
       sirv: 3.0.2
       tinyrainbow: 3.2.0
-      vitest: 5.1.2(@types/node@26.6.6)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.6)(jiti@2.7.0)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@7.0.2)(yaml@2.9.1))(happy-dom@21.0.4)(jsdom@27.4.0(supports-color@8.1.1))
+      vitest: 5.1.2(@types/node@26.6.6)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.6)(jiti@2.7.0)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))(happy-dom@21.0.4)(jsdom@27.4.0)
 
   '@vitest/utils@5.1.2':
     dependencies:
@@ -5437,8 +6004,8 @@ snapshots:
   agent-base@7.1.4:
     optional: true
 
-  ajv-formats@3.0.1:
-    dependencies:
+  ajv-formats@3.0.1(ajv@8.20.0):
+    optionalDependencies:
       ajv: 8.20.0
     optional: true
 
@@ -5551,6 +6118,8 @@ snapshots:
   chrome-trace-event@1.0.4:
     optional: true
 
+  cjs-module-lexer@2.3.0: {}
+
   cliui@9.0.1:
     dependencies:
       string-width: 7.2.0
@@ -5613,7 +6182,7 @@ snapshots:
   css-tree@3.2.1:
     dependencies:
       mdn-data: 2.27.1
-      source-map-js: 1.2.2
+      source-map-js: 1.3.0
     optional: true
 
   cssstyle@5.3.7:
@@ -5632,11 +6201,9 @@ snapshots:
       whatwg-url: 15.1.0
     optional: true
 
-  debug@4.4.3(supports-color@8.1.1):
+  debug@4.4.3:
     dependencies:
       ms: 2.1.3
-    optionalDependencies:
-      supports-color: 8.1.1
 
   decimal.js@10.6.0:
     optional: true
@@ -5805,7 +6372,7 @@ snapshots:
       buffer-image-size: 0.6.4
       entities: 7.0.1
       whatwg-mimetype: 3.0.0
-      ws: 8.22.0
+      ws: 8.23.1
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -5853,7 +6420,7 @@ snapshots:
       web-namespaces: 2.0.1
       zwitch: 2.0.4
 
-  hast-util-to-estree@3.1.3(supports-color@8.1.1):
+  hast-util-to-estree@3.1.3:
     dependencies:
       '@types/estree': 1.0.9
       '@types/estree-jsx': 1.0.5
@@ -5863,9 +6430,9 @@ snapshots:
       estree-util-attach-comments: 3.0.0
       estree-util-is-identifier-name: 3.0.0
       hast-util-whitespace: 3.0.0
-      mdast-util-mdx-expression: 2.0.1(supports-color@8.1.1)
-      mdast-util-mdx-jsx: 3.2.0(supports-color@8.1.1)
-      mdast-util-mdxjs-esm: 2.0.1(supports-color@8.1.1)
+      mdast-util-mdx-expression: 2.0.1
+      mdast-util-mdx-jsx: 3.2.0
+      mdast-util-mdxjs-esm: 2.0.1
       property-information: 7.2.0
       space-separated-tokens: 2.0.2
       style-to-js: 1.1.21
@@ -5888,7 +6455,7 @@ snapshots:
       stringify-entities: 4.0.4
       zwitch: 2.0.4
 
-  hast-util-to-jsx-runtime@2.3.7(supports-color@8.1.1):
+  hast-util-to-jsx-runtime@2.3.7:
     dependencies:
       '@types/estree': 1.0.9
       '@types/hast': 3.0.5
@@ -5897,9 +6464,9 @@ snapshots:
       devlop: 1.1.0
       estree-util-is-identifier-name: 3.0.0
       hast-util-whitespace: 3.0.0
-      mdast-util-mdx-expression: 2.0.1(supports-color@8.1.1)
-      mdast-util-mdx-jsx: 3.2.0(supports-color@8.1.1)
-      mdast-util-mdxjs-esm: 2.0.1(supports-color@8.1.1)
+      mdast-util-mdx-expression: 2.0.1
+      mdast-util-mdx-jsx: 3.2.0
+      mdast-util-mdxjs-esm: 2.0.1
       property-information: 7.2.0
       space-separated-tokens: 2.0.2
       style-to-object: 2.0.2
@@ -5945,18 +6512,18 @@ snapshots:
 
   html-void-elements@3.0.0: {}
 
-  http-proxy-agent@7.0.2(supports-color@8.1.1):
+  http-proxy-agent@7.0.2:
     dependencies:
       agent-base: 7.1.4
-      debug: 4.4.3(supports-color@8.1.1)
+      debug: 4.4.3
     transitivePeerDependencies:
       - supports-color
     optional: true
 
-  https-proxy-agent@7.0.6(supports-color@8.1.1):
+  https-proxy-agent@7.0.6:
     dependencies:
       agent-base: 7.1.4
-      debug: 4.4.3(supports-color@8.1.1)
+      debug: 4.4.3
     transitivePeerDependencies:
       - supports-color
     optional: true
@@ -6018,7 +6585,7 @@ snapshots:
     dependencies:
       argparse: 2.0.1
 
-  jsdom@27.4.0(supports-color@8.1.1):
+  jsdom@27.4.0:
     dependencies:
       '@acemir/cssom': 0.9.32
       '@asamuzakjp/dom-selector': 6.8.1
@@ -6027,8 +6594,8 @@ snapshots:
       data-urls: 6.0.1
       decimal.js: 10.6.0
       html-encoding-sniffer: 6.0.0
-      http-proxy-agent: 7.0.2(supports-color@8.1.1)
-      https-proxy-agent: 7.0.6(supports-color@8.1.1)
+      http-proxy-agent: 7.0.2
+      https-proxy-agent: 7.0.6
       is-potential-custom-element-name: 1.0.1
       parse5: 8.0.1
       saxes: 6.0.0
@@ -6038,7 +6605,7 @@ snapshots:
       webidl-conversions: 8.0.1
       whatwg-mimetype: 4.0.0
       whatwg-url: 15.1.0
-      ws: 8.22.0
+      ws: 8.23.1
       xml-name-validator: 5.0.0
     transitivePeerDependencies:
       - '@noble/hashes'
@@ -6201,14 +6768,14 @@ snapshots:
       unist-util-is: 6.0.1
       unist-util-visit-parents: 6.1.0
 
-  mdast-util-from-markdown@2.1.0(supports-color@8.1.1):
+  mdast-util-from-markdown@2.1.0:
     dependencies:
       '@types/mdast': 4.0.4
       '@types/unist': 3.0.3
       decode-named-character-reference: 1.3.0
       devlop: 1.1.0
       mdast-util-to-string: 4.0.0
-      micromark: 4.0.3(supports-color@8.1.1)
+      micromark: 4.0.3
       micromark-util-decode-numeric-character-reference: 2.0.2
       micromark-util-decode-string: 2.0.1
       micromark-util-normalize-identifier: 2.0.1
@@ -6226,67 +6793,67 @@ snapshots:
       mdast-util-find-and-replace: 3.0.4
       micromark-util-character: 2.1.1
 
-  mdast-util-gfm-footnote@2.1.0(supports-color@8.1.1):
+  mdast-util-gfm-footnote@2.1.0:
     dependencies:
       '@types/mdast': 4.0.4
       devlop: 1.1.0
-      mdast-util-from-markdown: 2.1.0(supports-color@8.1.1)
+      mdast-util-from-markdown: 2.1.0
       mdast-util-to-markdown: 2.2.1
       micromark-util-normalize-identifier: 2.0.1
     transitivePeerDependencies:
       - supports-color
 
-  mdast-util-gfm-strikethrough@2.0.1(supports-color@8.1.1):
+  mdast-util-gfm-strikethrough@2.0.1:
     dependencies:
       '@types/mdast': 4.0.4
-      mdast-util-from-markdown: 2.1.0(supports-color@8.1.1)
+      mdast-util-from-markdown: 2.1.0
       mdast-util-to-markdown: 2.2.1
     transitivePeerDependencies:
       - supports-color
 
-  mdast-util-gfm-table@2.0.0(supports-color@8.1.1):
+  mdast-util-gfm-table@2.0.0:
     dependencies:
       '@types/mdast': 4.0.4
       devlop: 1.1.0
       markdown-table: 3.0.4
-      mdast-util-from-markdown: 2.1.0(supports-color@8.1.1)
+      mdast-util-from-markdown: 2.1.0
       mdast-util-to-markdown: 2.2.1
     transitivePeerDependencies:
       - supports-color
 
-  mdast-util-gfm-task-list-item@2.0.0(supports-color@8.1.1):
+  mdast-util-gfm-task-list-item@2.0.0:
     dependencies:
       '@types/mdast': 4.0.4
       devlop: 1.1.0
-      mdast-util-from-markdown: 2.1.0(supports-color@8.1.1)
+      mdast-util-from-markdown: 2.1.0
       mdast-util-to-markdown: 2.2.1
     transitivePeerDependencies:
       - supports-color
 
-  mdast-util-gfm@3.1.0(supports-color@8.1.1):
+  mdast-util-gfm@3.1.0:
     dependencies:
-      mdast-util-from-markdown: 2.1.0(supports-color@8.1.1)
+      mdast-util-from-markdown: 2.1.0
       mdast-util-gfm-autolink-literal: 2.0.1
-      mdast-util-gfm-footnote: 2.1.0(supports-color@8.1.1)
-      mdast-util-gfm-strikethrough: 2.0.1(supports-color@8.1.1)
-      mdast-util-gfm-table: 2.0.0(supports-color@8.1.1)
-      mdast-util-gfm-task-list-item: 2.0.0(supports-color@8.1.1)
+      mdast-util-gfm-footnote: 2.1.0
+      mdast-util-gfm-strikethrough: 2.0.1
+      mdast-util-gfm-table: 2.0.0
+      mdast-util-gfm-task-list-item: 2.0.0
       mdast-util-to-markdown: 2.2.1
     transitivePeerDependencies:
       - supports-color
 
-  mdast-util-mdx-expression@2.0.1(supports-color@8.1.1):
+  mdast-util-mdx-expression@2.0.1:
     dependencies:
       '@types/estree-jsx': 1.0.5
       '@types/hast': 3.0.5
       '@types/mdast': 4.0.4
       devlop: 1.1.0
-      mdast-util-from-markdown: 2.1.0(supports-color@8.1.1)
+      mdast-util-from-markdown: 2.1.0
       mdast-util-to-markdown: 2.2.1
     transitivePeerDependencies:
       - supports-color
 
-  mdast-util-mdx-jsx@3.2.0(supports-color@8.1.1):
+  mdast-util-mdx-jsx@3.2.0:
     dependencies:
       '@types/estree-jsx': 1.0.5
       '@types/hast': 3.0.5
@@ -6294,7 +6861,7 @@ snapshots:
       '@types/unist': 3.0.3
       ccount: 2.0.1
       devlop: 1.1.0
-      mdast-util-from-markdown: 2.1.0(supports-color@8.1.1)
+      mdast-util-from-markdown: 2.1.0
       mdast-util-to-markdown: 2.2.1
       parse-entities: 4.0.2
       stringify-entities: 4.0.4
@@ -6303,23 +6870,23 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  mdast-util-mdx@3.0.0(supports-color@8.1.1):
+  mdast-util-mdx@3.0.0:
     dependencies:
-      mdast-util-from-markdown: 2.1.0(supports-color@8.1.1)
-      mdast-util-mdx-expression: 2.0.1(supports-color@8.1.1)
-      mdast-util-mdx-jsx: 3.2.0(supports-color@8.1.1)
-      mdast-util-mdxjs-esm: 2.0.1(supports-color@8.1.1)
+      mdast-util-from-markdown: 2.1.0
+      mdast-util-mdx-expression: 2.0.1
+      mdast-util-mdx-jsx: 3.2.0
+      mdast-util-mdxjs-esm: 2.0.1
       mdast-util-to-markdown: 2.2.1
     transitivePeerDependencies:
       - supports-color
 
-  mdast-util-mdxjs-esm@2.0.1(supports-color@8.1.1):
+  mdast-util-mdxjs-esm@2.0.1:
     dependencies:
       '@types/estree-jsx': 1.0.5
       '@types/hast': 3.0.5
       '@types/mdast': 4.0.4
       devlop: 1.1.0
-      mdast-util-from-markdown: 2.1.0(supports-color@8.1.1)
+      mdast-util-from-markdown: 2.1.0
       mdast-util-to-markdown: 2.2.1
     transitivePeerDependencies:
       - supports-color
@@ -6341,9 +6908,9 @@ snapshots:
       unist-util-visit: 5.2.0
       vfile: 6.0.3
 
-  mdast-util-to-markdown-cjk-friendly-gfm-strikethrough@1.0.1(@types/mdast@4.0.4)(micromark-util-types@2.0.3)(supports-color@8.1.1):
+  mdast-util-to-markdown-cjk-friendly-gfm-strikethrough@1.0.1(@types/mdast@4.0.4)(micromark-util-types@2.0.3):
     dependencies:
-      mdast-util-gfm-strikethrough: 2.0.1(supports-color@8.1.1)
+      mdast-util-gfm-strikethrough: 2.0.1
       mdast-util-to-markdown: 2.2.1
       mdast-util-to-markdown-cjk-friendly: 1.0.1(@types/mdast@4.0.4)(micromark-util-types@2.0.3)
     optionalDependencies:
@@ -6410,11 +6977,11 @@ snapshots:
       micromark-util-symbol: 2.0.1
       micromark-util-types: 2.0.3
 
-  micromark-extension-cjk-friendly-gfm-strikethrough@2.0.1(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1)):
+  micromark-extension-cjk-friendly-gfm-strikethrough@2.0.1(micromark-util-types@2.0.3)(micromark@4.0.3):
     dependencies:
       devlop: 1.1.0
       get-east-asian-width: 1.7.0
-      micromark: 4.0.3(supports-color@8.1.1)
+      micromark: 4.0.3
       micromark-extension-cjk-friendly-util: 3.0.1(micromark-util-types@2.0.3)
       micromark-util-character: 2.1.1
       micromark-util-chunked: 2.0.1
@@ -6431,10 +6998,10 @@ snapshots:
     optionalDependencies:
       micromark-util-types: 2.0.3
 
-  micromark-extension-cjk-friendly@2.0.2(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1)):
+  micromark-extension-cjk-friendly@2.0.2(micromark-util-types@2.0.3)(micromark@4.0.3):
     dependencies:
       devlop: 1.1.0
-      micromark: 4.0.3(supports-color@8.1.1)
+      micromark: 4.0.3
       micromark-extension-cjk-friendly-util: 3.0.1(micromark-util-types@2.0.3)
       micromark-util-chunked: 2.0.1
       micromark-util-resolve-all: 2.0.1
@@ -6669,10 +7236,10 @@ snapshots:
 
   micromark-util-types@2.0.3: {}
 
-  micromark@4.0.3(supports-color@8.1.1):
+  micromark@4.0.3:
     dependencies:
       '@types/debug': 4.1.13
-      debug: 4.4.3(supports-color@8.1.1)
+      debug: 4.4.3
       decode-named-character-reference: 1.3.0
       devlop: 1.1.0
       micromark-core-commonmark: 2.0.4
@@ -6699,16 +7266,12 @@ snapshots:
     dependencies:
       brace-expansion: 5.0.12
 
-  minimizer-webpack-plugin@5.14.0(lightningcss@1.33.0)(postcss@8.5.31)(uglify-js@3.19.3)(webpack@5.112.2(lightningcss@1.33.0)(postcss@8.5.31)(uglify-js@3.19.3)):
+  minimizer-webpack-plugin@5.14.0(webpack@5.112.2):
     dependencies:
       jest-worker: 27.5.1
-      schema-utils: 4.8.2(webpack@5.112.2(lightningcss@1.33.0)(postcss@8.5.31)(uglify-js@3.19.3))
+      schema-utils: 4.8.2(webpack@5.112.2)
       terser: 5.51.2
-      webpack: 5.112.2(lightningcss@1.33.0)(postcss@8.5.31)(uglify-js@3.19.3)
-    optionalDependencies:
-      lightningcss: 1.33.0
-      postcss: 8.5.31
-      uglify-js: 3.19.3
+      webpack: 5.112.2
     optional: true
 
   mrmime@2.0.1: {}
@@ -6738,7 +7301,7 @@ snapshots:
       regex: 6.1.0
       regex-recursion: 6.0.2
 
-  oxfmt@0.81.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)):
+  oxfmt@0.81.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)):
     dependencies:
       tinypool: 2.2.0
     optionalDependencies:
@@ -6761,17 +7324,17 @@ snapshots:
       '@oxfmt/binding-win32-arm64-msvc': 0.81.0
       '@oxfmt/binding-win32-ia32-msvc': 0.81.0
       '@oxfmt/binding-win32-x64-msvc': 0.81.0
-      vite-plus: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
+      vite-plus: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
 
-  oxlint-flat-config@0.4.0(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)):
+  oxlint-flat-config@0.4.0(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)))(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)):
     dependencies:
       get-oxlint-rules: 0.3.1
       glob-distribute: 0.1.0
     optionalDependencies:
-      oxlint: 1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
-      vite-plus: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
+      oxlint: 1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
+      vite-plus: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
 
-  oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)):
+  oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)):
     optionalDependencies:
       '@oxlint/binding-android-arm-eabi': 1.96.0
       '@oxlint/binding-android-arm64': 1.96.0
@@ -6792,7 +7355,7 @@ snapshots:
       '@oxlint/binding-win32-arm64-msvc': 1.96.0
       '@oxlint/binding-win32-ia32-msvc': 1.96.0
       '@oxlint/binding-win32-x64-msvc': 1.96.0
-      vite-plus: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
+      vite-plus: 1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1)
 
   p-limit@4.0.0:
     dependencies:
@@ -6869,6 +7432,8 @@ snapshots:
       nanoid: 3.3.20
       picocolors: 1.1.1
       source-map-js: 1.3.0
+
+  prettier@3.10.2: {}
 
   pretty-format@27.5.1:
     dependencies:
@@ -6979,18 +7544,18 @@ snapshots:
       hast-util-raw: 9.1.0
       vfile: 6.0.3
 
-  rehype-recma@1.0.0(supports-color@8.1.1):
+  rehype-recma@1.0.0:
     dependencies:
       '@types/estree': 1.0.9
       '@types/hast': 3.0.5
-      hast-util-to-estree: 3.1.3(supports-color@8.1.1)
+      hast-util-to-estree: 3.1.3
     transitivePeerDependencies:
       - supports-color
 
-  remark-cjk-friendly-gfm-strikethrough@2.3.2(@types/mdast@4.0.4)(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1)(unified@11.0.5):
+  remark-cjk-friendly-gfm-strikethrough@2.3.2(@types/mdast@4.0.4)(micromark-util-types@2.0.3)(micromark@4.0.3)(unified@11.0.5):
     dependencies:
-      mdast-util-to-markdown-cjk-friendly-gfm-strikethrough: 1.0.1(@types/mdast@4.0.4)(micromark-util-types@2.0.3)(supports-color@8.1.1)
-      micromark-extension-cjk-friendly-gfm-strikethrough: 2.0.1(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))
+      mdast-util-to-markdown-cjk-friendly-gfm-strikethrough: 1.0.1(@types/mdast@4.0.4)(micromark-util-types@2.0.3)
+      micromark-extension-cjk-friendly-gfm-strikethrough: 2.0.1(micromark-util-types@2.0.3)(micromark@4.0.3)
       unified: 11.0.5
     optionalDependencies:
       '@types/mdast': 4.0.4
@@ -6999,10 +7564,10 @@ snapshots:
       - micromark-util-types
       - supports-color
 
-  remark-cjk-friendly@2.3.3(@types/mdast@4.0.4)(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(unified@11.0.5):
+  remark-cjk-friendly@2.3.3(@types/mdast@4.0.4)(micromark-util-types@2.0.3)(micromark@4.0.3)(unified@11.0.5):
     dependencies:
       mdast-util-to-markdown-cjk-friendly: 1.0.1(@types/mdast@4.0.4)(micromark-util-types@2.0.3)
-      micromark-extension-cjk-friendly: 2.0.2(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))
+      micromark-extension-cjk-friendly: 2.0.2(micromark-util-types@2.0.3)(micromark@4.0.3)
       unified: 11.0.5
     optionalDependencies:
       '@types/mdast': 4.0.4
@@ -7010,25 +7575,25 @@ snapshots:
       - micromark
       - micromark-util-types
 
-  remark-gfm@4.0.1(supports-color@8.1.1):
+  remark-gfm@4.0.1:
     dependencies:
       '@types/mdast': 4.0.4
-      mdast-util-gfm: 3.1.0(supports-color@8.1.1)
+      mdast-util-gfm: 3.1.0
       micromark-extension-gfm: 3.0.0
-      remark-parse: 11.0.0(supports-color@8.1.1)
+      remark-parse: 11.0.0
       remark-stringify: 11.0.0
       unified: 11.0.5
     transitivePeerDependencies:
       - supports-color
 
-  remark-mdc@3.11.1(supports-color@8.1.1):
+  remark-mdc@3.11.1:
     dependencies:
       '@types/mdast': 4.0.4
       '@types/unist': 3.0.3
       flat: 6.0.1
-      mdast-util-from-markdown: 2.1.0(supports-color@8.1.1)
+      mdast-util-from-markdown: 2.1.0
       mdast-util-to-markdown: 2.2.1
-      micromark: 4.0.3(supports-color@8.1.1)
+      micromark: 4.0.3
       micromark-core-commonmark: 2.0.4
       micromark-factory-space: 2.1.0
       micromark-factory-whitespace: 2.0.1
@@ -7044,17 +7609,17 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  remark-mdx@3.1.1(supports-color@8.1.1):
+  remark-mdx@3.1.1:
     dependencies:
-      mdast-util-mdx: 3.0.0(supports-color@8.1.1)
+      mdast-util-mdx: 3.0.0
       micromark-extension-mdxjs: 3.0.0
     transitivePeerDependencies:
       - supports-color
 
-  remark-parse@11.0.0(supports-color@8.1.1):
+  remark-parse@11.0.0:
     dependencies:
       '@types/mdast': 4.0.4
-      mdast-util-from-markdown: 2.1.0(supports-color@8.1.1)
+      mdast-util-from-markdown: 2.1.0
       micromark-util-types: 2.0.3
       unified: 11.0.5
     transitivePeerDependencies:
@@ -7080,18 +7645,28 @@ snapshots:
 
   resolve-from@5.0.0: {}
 
-  rspress-plugin-devkit@1.0.1(@rspress/core@2.1.1(@rspack/core@2.3.0(@swc/helpers@0.5.23))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1))(supports-color@8.1.1):
+  rsbuild-plugin-dts@1.1.1(@rsbuild/core@2.3.8(core-js@3.42.0))(typescript@7.0.2):
     dependencies:
-      '@rspress/core': 2.1.1(@rspack/core@2.3.0(@swc/helpers@0.5.23))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@rsbuild/core': 2.3.8(core-js@3.42.0)
+      '@swc-next/parser': 0.9.1
+      '@swc-next/walker': 0.9.1
+    optionalDependencies:
+      typescript: 7.0.2
+    transitivePeerDependencies:
+      - '@swc-next/parser-binding-wasm'
+
+  rspress-plugin-devkit@1.0.1(@rspress/core@2.1.1(@rspack/core@2.3.6(@swc/helpers@0.5.24))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3)):
+    dependencies:
+      '@rspress/core': 2.1.1(@rspack/core@2.3.6(@swc/helpers@0.5.24))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3)
       '@types/estree-jsx': 1.0.5
       '@types/hast': 3.0.5
       '@types/mdast': 4.0.4
-      mdast-util-from-markdown: 2.1.0(supports-color@8.1.1)
-      mdast-util-mdx-jsx: 3.2.0(supports-color@8.1.1)
-      mdast-util-mdxjs-esm: 2.0.1(supports-color@8.1.1)
+      mdast-util-from-markdown: 2.1.0
+      mdast-util-mdx-jsx: 3.2.0
+      mdast-util-mdxjs-esm: 2.0.1
       mdast-util-to-markdown: 2.2.1
       mdast-util-to-string: 4.0.0
-      remark-mdc: 3.11.1(supports-color@8.1.1)
+      remark-mdc: 3.11.1
       ts-morph: 27.0.2
       unified: 11.0.5
       unist-util-visit: 5.2.0
@@ -7100,13 +7675,47 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  rspress-plugin-reading-time@1.0.2(@rspress/core@2.1.1(@rspack/core@2.3.0(@swc/helpers@0.5.23))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1))(supports-color@8.1.1):
+  rspress-plugin-reading-time@1.0.2(@rspress/core@2.1.1(@rspack/core@2.3.6(@swc/helpers@0.5.24))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3)):
     dependencies:
-      '@rspress/core': 2.1.1(@rspack/core@2.3.0(@swc/helpers@0.5.23))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@rspress/core': 2.1.1(@rspack/core@2.3.6(@swc/helpers@0.5.24))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3)
       reading-time: 1.5.0
-      rspress-plugin-devkit: 1.0.1(@rspress/core@2.1.1(@rspack/core@2.3.0(@swc/helpers@0.5.23))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1))(supports-color@8.1.1)
+      rspress-plugin-devkit: 1.0.1(@rspress/core@2.1.1(@rspack/core@2.3.6(@swc/helpers@0.5.24))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3))
     transitivePeerDependencies:
       - supports-color
+
+  rstack@0.10.1(@rspress/core@2.1.1(@rspack/core@2.3.6(@swc/helpers@0.5.24))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3))(core-js@3.42.0)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(typescript@7.0.2):
+    dependencies:
+      '@rsbuild/core': 2.3.8(core-js@3.42.0)
+      '@rslib/core': 1.1.1(core-js@3.42.0)(typescript@7.0.2)
+      '@rslint/core': 0.11.0(jiti@2.7.0)
+      '@rstest/core': 1.0.0-beta.2(core-js@3.42.0)(happy-dom@21.0.4)(jsdom@27.4.0)
+      '@swc-next/parser': 0.9.1
+      prettier: 3.10.2
+      tinypool: 2.2.0
+    optionalDependencies:
+      '@rspress/core': 2.1.1(@rspack/core@2.3.6(@swc/helpers@0.5.24))(core-js@3.42.0)(micromark-util-types@2.0.3)(micromark@4.0.3)
+      '@rstackjs/cli-darwin-arm64': 0.10.1
+      '@rstackjs/cli-darwin-x64': 0.10.1
+      '@rstackjs/cli-linux-arm64-gnu': 0.10.1
+      '@rstackjs/cli-linux-arm64-musl': 0.10.1
+      '@rstackjs/cli-linux-ppc64-gnu': 0.10.1
+      '@rstackjs/cli-linux-riscv64-gnu': 0.10.1
+      '@rstackjs/cli-linux-riscv64-musl': 0.10.1
+      '@rstackjs/cli-linux-s390x-gnu': 0.10.1
+      '@rstackjs/cli-linux-x64-gnu': 0.10.1
+      '@rstackjs/cli-linux-x64-musl': 0.10.1
+      '@rstackjs/cli-win32-arm64-msvc': 0.10.1
+      '@rstackjs/cli-win32-ia32-msvc': 0.10.1
+      '@rstackjs/cli-win32-x64-msvc': 0.10.1
+    transitivePeerDependencies:
+      - '@microsoft/api-extractor'
+      - '@module-federation/runtime-tools'
+      - '@swc-next/parser-binding-wasm'
+      - core-js
+      - happy-dom
+      - jiti
+      - jsdom
+      - typescript
 
   rxjs@7.8.2:
     dependencies:
@@ -7205,7 +7814,7 @@ snapshots:
     dependencies:
       chokidar: 5.0.0
       immutable: 5.1.9
-      source-map-js: 1.2.2
+      source-map-js: 1.3.0
     optionalDependencies:
       '@parcel/watcher': 2.6.0
     optional: true
@@ -7221,14 +7830,14 @@ snapshots:
 
   scheduler@0.28.0: {}
 
-  schema-utils@4.8.2(webpack@5.112.2(lightningcss@1.33.0)(postcss@8.5.31)(uglify-js@3.19.3)):
+  schema-utils@4.8.2(webpack@5.112.2):
     dependencies:
       '@types/json-schema': 7.0.15
       ajv: 8.20.0
-      ajv-formats: 3.0.1
+      ajv-formats: 3.0.1(ajv@8.20.0)
       ajv-keywords: 5.1.0(ajv@8.20.0)
     optionalDependencies:
-      webpack: 5.112.2(lightningcss@1.33.0)(postcss@8.5.31)(uglify-js@3.19.3)
+      webpack: 5.112.2
     optional: true
 
   scroll-into-view-if-needed@3.1.0:
@@ -7421,9 +8030,6 @@ snapshots:
       '@typescript/typescript-win32-arm64': 7.0.2
       '@typescript/typescript-win32-x64': 7.0.2
 
-  uglify-js@3.19.3:
-    optional: true
-
   unconfig-core@7.5.0:
     dependencies:
       '@quansync/fs': 1.1.0
@@ -7517,23 +8123,23 @@ snapshots:
       '@types/unist': 3.0.3
       vfile-message: 4.0.3
 
-  vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1):
+  vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1):
     dependencies:
       '@oxc-project/runtime': 0.161.0
       '@oxc-project/types': 0.161.0
       '@oxlint/plugins': 1.96.0
       '@vitest/browser': 5.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.6)(jiti@2.7.0)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@7.0.2)(yaml@2.9.1))(vitest@5.1.2)
-      '@vitest/browser-preview': 5.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.6)(jiti@2.7.0)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@7.0.2)(yaml@2.9.1))(vitest@5.1.2)
+      '@vitest/browser-preview': 5.1.2(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.6)(jiti@2.7.0)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))(vitest@5.1.2)
       '@vitest/mocker': 5.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.6)(jiti@2.7.0)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@7.0.2)(yaml@2.9.1))
       '@vitest/pretty-format': 5.1.2
       '@vitest/snapshot': 5.1.2
       '@vitest/spy': 5.1.2
       '@vitest/utils': 5.1.2
-      oxfmt: 0.81.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
-      oxlint: 1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0(supports-color@8.1.1))(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
+      oxfmt: 0.81.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
+      oxlint: 1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2(vitest@5.1.2))(happy-dom@21.0.4)(jiti@2.7.0)(jsdom@27.4.0)(playwright@1.64.1)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
       tsrs: 7.1.0-beta.tsrs7
       vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.6)(jiti@2.7.0)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@7.0.2)(yaml@2.9.1)'
-      vitest: 5.1.2(@types/node@26.6.6)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.6)(jiti@2.7.0)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@7.0.2)(yaml@2.9.1))(happy-dom@21.0.4)(jsdom@27.4.0(supports-color@8.1.1))
+      vitest: 5.1.2(@types/node@26.6.6)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.6)(jiti@2.7.0)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))(happy-dom@21.0.4)(jsdom@27.4.0)
     optionalDependencies:
       '@voidzero-dev/vite-plus-darwin-arm64': 1.9.0
       '@voidzero-dev/vite-plus-darwin-x64': 1.9.0
@@ -7580,7 +8186,7 @@ snapshots:
       - vue-tsc
       - yaml
 
-  vitest@5.1.2(@types/node@26.6.6)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.6)(jiti@2.7.0)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))(happy-dom@21.0.4)(jsdom@27.4.0(supports-color@8.1.1)):
+  vitest@5.1.2(@types/node@26.6.6)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.6)(jiti@2.7.0)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))(happy-dom@21.0.4)(jsdom@27.4.0):
     dependencies:
       '@types/chai': 5.2.3
       '@vitest/mocker': 5.1.2(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.6)(jiti@2.7.0)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))
@@ -7601,32 +8207,7 @@ snapshots:
       '@vitest/browser-preview': 5.1.2(@voidzero-dev/vite-plus-core@1.3.0(@types/node@26.6.6)(jiti@2.7.0)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))(vitest@5.1.2)
       '@vitest/ui': 5.1.2(vitest@5.1.2)
       happy-dom: 21.0.4
-      jsdom: 27.4.0(supports-color@8.1.1)
-    transitivePeerDependencies:
-      - msw
-
-  vitest@5.1.2(@types/node@26.6.6)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.6)(jiti@2.7.0)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@7.0.2)(yaml@2.9.1))(happy-dom@21.0.4)(jsdom@27.4.0(supports-color@8.1.1)):
-    dependencies:
-      '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.6)(jiti@2.7.0)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@7.0.2)(yaml@2.9.1))
-      chai: 6.3.0
-      es-module-lexer: 2.3.2
-      expect-type: 1.4.0
-      magic-string: 1.4.5
-      obug: 3.0.0
-      picomatch: 4.0.7
-      std-env: 4.3.0
-      tinybench: 6.2.5
-      tinyexec: 1.3.1
-      tinyglobby: 0.2.17
-      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.6)(jiti@2.7.0)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@7.0.2)(yaml@2.9.1)'
-      why-is-node-running: 3.2.1
-    optionalDependencies:
-      '@types/node': 26.6.6
-      '@vitest/browser-preview': 5.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.6)(jiti@2.7.0)(sass-embedded@1.107.1)(sass@1.107.1)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@7.0.2)(yaml@2.9.1))(vitest@5.1.2)
-      '@vitest/ui': 5.1.2(vitest@5.1.2)
-      happy-dom: 21.0.4
-      jsdom: 27.4.0(supports-color@8.1.1)
+      jsdom: 27.4.0
     transitivePeerDependencies:
       - msw
 
@@ -7648,7 +8229,7 @@ snapshots:
   webpack-sources@3.7.0:
     optional: true
 
-  webpack@5.112.2(lightningcss@1.33.0)(postcss@8.5.31)(uglify-js@3.19.3):
+  webpack@5.112.2:
     dependencies:
       '@types/estree': 1.0.9
       '@types/json-schema': 7.0.15
@@ -7662,8 +8243,8 @@ snapshots:
       events: 3.3.0
       graceful-fs: 4.2.11
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.14.0(lightningcss@1.33.0)(postcss@8.5.31)(uglify-js@3.19.3)(webpack@5.112.2(lightningcss@1.33.0)(postcss@8.5.31)(uglify-js@3.19.3))
-      schema-utils: 4.8.2(webpack@5.112.2(lightningcss@1.33.0)(postcss@8.5.31)(uglify-js@3.19.3))
+      minimizer-webpack-plugin: 5.14.0(webpack@5.112.2)
+      schema-utils: 4.8.2(webpack@5.112.2)
       tapable: 2.3.3
       watchpack: 2.6.3
       webpack-sources: 3.7.0
@@ -7708,9 +8289,6 @@ snapshots:
       ansi-styles: 6.2.3
       string-width: 7.2.0
       strip-ansi: 7.2.0
-
-  ws@8.22.0:
-    optional: true
 
   ws@8.23.1: {}
 
