@@ -1,0 +1,18 @@
+.gitignore
+  h_a57efa94f24ca5 23-48
+package.json
+  h_a57efa94f24ca5 7-10,13-18,21
+pnpm-lock.yaml
+  h_a57efa94f24ca5 1-16393
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ad2e1538d7247af38f162989907ff8ee43ab8916",
+  "prompts": {},
+  "humans": {
+    "h_a57efa94f24ca5": {
+      "author": "heyongqi10 <heyongqi10@jd.com>"
+    }
+  }
+}
