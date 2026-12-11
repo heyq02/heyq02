@@ -4,15 +4,15 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "astro dev",
+    "astro": "astro",
     "build": "astro build",
-    "preview": "astro preview",
-    "astro": "astro"
+    "dev": "astro dev",
+    "preview": "astro preview"
   },
   "devDependencies": {
-    "astro": "7.5.0",
     "@liangmi/vp-config": "1.1.1",
     "@types/node": "22",
+    "astro": "7.5.0",
     "bumpp": "12.3.0",
     "typescript": "7.0.2",
     "vite-plus": "1.8.0"
