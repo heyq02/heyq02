@@ -1,0 +1,14 @@
+src/pages/index.astro
+  h_a57efa94f24ca5 2-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e2c721815b67c5fb32fc55df5d3a6c52119e5ac7",
+  "prompts": {},
+  "humans": {
+    "h_a57efa94f24ca5": {
+      "author": "heyongqi10 <heyongqi10@jd.com>"
+    }
+  }
+}
