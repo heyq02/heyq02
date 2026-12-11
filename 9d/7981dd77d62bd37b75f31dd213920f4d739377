@@ -1,0 +1,14 @@
+.npmrc
+  h_a57efa94f24ca5 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9d7981dd77d62bd37b75f31dd213920f4d739377",
+  "prompts": {},
+  "humans": {
+    "h_a57efa94f24ca5": {
+      "author": "heyongqi10 <heyongqi10@jd.com>"
+    }
+  }
+}
