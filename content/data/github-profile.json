@@ -5,7 +5,7 @@
       "href": "https://github.com/heyq02/simpleicons.dev",
       "summary": "Showcase your skills on your GitHub readme or resumé with ease.",
       "language": "TypeScript",
-      "stars": 171,
+      "stars": 169,
       "forks": 0
     },
     {
@@ -13,12 +13,12 @@
       "href": "https://github.com/heyq02/keyboard-source-locker",
       "summary": "macOS menu-bar utility that locks the active keyboard input source to your choice",
       "language": "Swift",
-      "stars": 99,
+      "stars": 92,
       "forks": 0
     }
   ],
   "contributions": {
-    "total": 213,
+    "total": 212,
     "href": "https://github.com/heyq02",
     "weeks": [
       [
@@ -1472,13 +1472,13 @@
         },
         {
           "date": "2026-09-14",
-          "count": 1,
-          "level": 1
+          "count": 0,
+          "level": 0
         },
         {
           "date": "2026-09-15",
-          "count": 1,
-          "level": 1
+          "count": 0,
+          "level": 0
         },
         {
           "date": "2026-09-16",
@@ -1953,6 +1953,11 @@
         },
         {
           "date": "2026-12-14",
+          "count": 1,
+          "level": 1
+        },
+        {
+          "date": "2026-12-15",
           "count": 0,
           "level": 0
         }
