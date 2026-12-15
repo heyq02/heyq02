@@ -14,7 +14,7 @@
   "dependencies": {
     "@heyq02/rspress-plugin-utils": "workspace:*",
     "@heyq02/rspress-site-content": "workspace:*",
-    "@octokit/graphql": "^9.0.5"
+    "@octokit/graphql": "^9.0.6"
   },
   "devDependencies": {
     "@liangmi/vp-config": "catalog:",
