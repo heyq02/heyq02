@@ -34,7 +34,7 @@ jobs:
           fetch-depth: 0
 
       - name: Setup Vite Plus
-        uses: voidzero-dev/setup-vp@v1.22.0
+        uses: voidzero-dev/setup-vp@v1.23.1
         with:
           node-version: lts
           # Fresh deps for release reproducibility (npm trusted-publishing guidance).
